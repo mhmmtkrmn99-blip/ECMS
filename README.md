@@ -1,5 +1,7 @@
 # ECMS
 
+![ECMS open-source publishing system with bilingual setup, a block editor, draft previews, menus and widgets, responsive design, and SEO and sitemaps](docs/ecms-promo-en.png)
+
 [Türkçe kurulum kılavuzu](README.tr.md)
 
 ECMS is a starter for publishing websites, built with Astro and EmDash. It includes a responsive public site, a post editor with draft previews, categories, site search, navigation menus and widget areas. The setup, admin interface and public site controls are available in English and Turkish.
