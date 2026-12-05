@@ -2,11 +2,13 @@
 
 ![ECMS open-source publishing system with bilingual setup, a block editor, draft previews, menus and widgets, responsive design, and SEO and sitemaps](docs/ecms-promo-en.png)
 
+Built with [Astro](https://github.com/withastro/astro) · [EmDash](https://github.com/emdash-cms/emdash) · [daisyUI](https://github.com/saadeghi/daisyui)
+
 [Türkçe kurulum kılavuzu](README.tr.md)
 
 ECMS is a starter for publishing websites, built with Astro and EmDash. It includes a responsive public site, a post editor with draft previews, categories, site search, navigation menus and widget areas. The setup, admin interface and public site controls are available in English and Turkish.
 
-Astro renders the public pages, EmDash supplies content management, and daisyUI styles the interface. [Astro](https://astro.build/) · [EmDash](https://emdashcms.com/) · [daisyUI](https://daisyui.com/)
+Astro renders the public pages, EmDash supplies content management, and daisyUI styles the interface.
 
 ![ECMS home page with the sample category, navigation and Hello World post](docs/screenshots/ecms-home-desktop.png)
 
