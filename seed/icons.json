@@ -1,0 +1,38 @@
+{
+  "feedback-info": {
+    "path": "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-11v5m0-8h.01"
+  },
+  "contents-list": {
+    "path": "M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"
+  },
+  "feedback-warning": {
+    "path": "M12 3 2 21h20L12 3Zm0 7v4m0 3h.01"
+  },
+  "feedback-error": {
+    "path": "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM9 9l6 6m0-6-6 6"
+  },
+  "feedback-success": {
+    "path": "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm-5-10 3 3 7-7"
+  },
+  "search": {
+    "path": "M15.5 15.5 20 20M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"
+  },
+  "menu": {
+    "path": "M4 6h16M4 12h16M4 18h16"
+  },
+  "home": {
+    "path": "M3 10.5 12 3l9 7.5M5 9v12h5v-6h4v6h5V9"
+  },
+  "share": {
+    "path": "M12 15V3m-4 4 4-4 4 4M6 11H4v10h16V11h-2"
+  },
+  "copy-link": {
+    "path": "M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2m2 6a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"
+  },
+  "book": {
+    "path": "M3 4h6a4 4 0 0 1 3 1.5A4 4 0 0 1 15 4h6v15h-6a4 4 0 0 0-3 1.5A4 4 0 0 0 9 19H3V4Zm9 2v14M6 8h3m-3 4h3m6-4h3m-3 4h3"
+  },
+  "folder": {
+    "path": "M3 6h7l2 3h9v12H3V6Zm0 0V3h7l2 3h7v3"
+  }
+}

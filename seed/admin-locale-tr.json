@@ -1,0 +1,2823 @@
+{
+  "+/3bCd": [
+    "Bu içerikler WordPress’te parolayla korunuyordu. EmDash’te içeriğe özel parola desteği bulunmadığından taslak olarak içe aktarıldılar. Yayımlamadan önce her birini gözden geçirin."
+  ],
+  "+4hbkZ": [
+    "F#"
+  ],
+  "+5Yc64": [
+    "En az bir alanı doldurun."
+  ],
+  "+5qtC1": [
+    "spam"
+  ],
+  "+9iJEJ": [
+    "Artık yetki verebilirsiniz."
+  ],
+  "+RIIrS": [
+    "En üste taşı"
+  ],
+  "+n2F0A": [
+    "Bu URL kısa adı ayrılmıştır. Başka bir kısa ad girin."
+  ],
+  "+r6NzZ": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "Burada ",
+          "#",
+          " kişi daha var"
+        ],
+        "other": [
+          "Burada ",
+          "#",
+          " kişi daha var"
+        ]
+      }
+    ]
+  ],
+  "/8sq0/": [
+    "Tema mağazası"
+  ],
+  "/EtEwg": [
+    "Menü öğesi eklenemedi"
+  ],
+  "/HVMG5": [
+    "Bu adı başka bir klasör kullanıyor. Farklı bir ad girin."
+  ],
+  "/HgF9q": [
+    "Sıralama ölçütü"
+  ],
+  "/S9G4c": [
+    "En az ",
+    [
+      "formatted"
+    ],
+    " girin"
+  ],
+  "/SuxH7": [
+    "Bileşenler yeniden sıralanamadı"
+  ],
+  "/Z+cE3": [
+    "Yorumlar yüklenemedi"
+  ],
+  "/gyI39": [
+    "Atmosphere kullanıcı adı"
+  ],
+  "/wcM4+": [
+    [
+      "name"
+    ],
+    " · Görüntülüyor"
+  ],
+  "0F2sI+": [
+    "Twitter"
+  ],
+  "0Nr3Cf": [
+    "Cihazı yetkilendir"
+  ],
+  "0Sx8TJ": [
+    "Grup yok"
+  ],
+  "0kfE3Q": [
+    "Kenar çubuğundaki varsayılan sırayı belirlemek için sürükleyin."
+  ],
+  "0wdd7X": [
+    "Katıl"
+  ],
+  "1CalO6": [
+    "Stil"
+  ],
+  "1EnPMM": [
+    "Bu metne yorum eklenemiyor"
+  ],
+  "1F5MDM": [
+    "Metin yazın…"
+  ],
+  "1F61KQ": [
+    "“",
+    [
+      "0"
+    ],
+    "” bu menüden kaldırılacak. Bu işlem geri alınamaz."
+  ],
+  "1JAzL/": [
+    "Bileşen güncellenemedi"
+  ],
+  "1Jdlzo": [
+    [
+      "minimum",
+      "plural",
+      {
+        "one": [
+          "En az ",
+          "#",
+          " öğe ekleyin"
+        ],
+        "other": [
+          "En az ",
+          "#",
+          " öğe ekleyin"
+        ]
+      }
+    ]
+  ],
+  "1OAdnO": [
+    "Biçimi kontrol edin"
+  ],
+  "1OZAjn": [
+    "Bu adı kullanan başka bir bileşen alanı var. Başka bir ad yazın."
+  ],
+  "1P4C0K": [
+    "Yanıt e-posta adresi (isteğe bağlı)"
+  ],
+  "1SlsPf": [
+    "Çerçeveli"
+  ],
+  "1ahsTX": [
+    "Kenar çubuklarınız yüklenemedi"
+  ],
+  "1eFf/T": [
+    "Yayımlanan sürümü görüntüle"
+  ],
+  "1haDZE": [
+    "Gruba göre filtrele"
+  ],
+  "2/EkSe": [
+    "Yanıt gönderilemedi"
+  ],
+  "21bXBT": [
+    "Gönderenin adı (isteğe bağlı)"
+  ],
+  "22YJG8": [
+    "Arama motorlarından gizli"
+  ],
+  "28sfnx": [
+    "Iframe"
+  ],
+  "2FYpfJ": [
+    "Diğer"
+  ],
+  "2FoHU3": [
+    "Çözüldü olarak işaretle"
+  ],
+  "2O3jmg": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "İçeriğin yayın planı kaldırılır. Siz yeniden yayımlayana kadar ziyaretçiler içeriği göremez."
+        ],
+        "other": [
+          "İçeriklerin yayın planları kaldırılır. Siz yeniden yayımlayana kadar ziyaretçiler bu içerikleri göremez."
+        ]
+      }
+    ]
+  ],
+  "2PC79D": [
+    "Bu bloğun kayıtlı tanımına erişilemediği için bloğu sildikten sonra geri yükleyemezsiniz."
+  ],
+  "2Z3fWd": [
+    "Bileşen alanı alınamadı"
+  ],
+  "2gjMty": [
+    [
+      "min"
+    ],
+    " ile ",
+    [
+      "max"
+    ],
+    " arasında bir sayı girin."
+  ],
+  "2hmfpd": [
+    [
+      "maximum",
+      "plural",
+      {
+        "one": [
+          "En fazla ",
+          "#",
+          " öğe kullanın"
+        ],
+        "other": [
+          "En fazla ",
+          "#",
+          " öğe kullanın"
+        ]
+      }
+    ]
+  ],
+  "2qNhQ4": [
+    "Astro"
+  ],
+  "2qtCQl": [
+    "Yayına al"
+  ],
+  "3+tQ+K": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "Bir kayıt daha gösterilmiyor."
+        ],
+        "other": [
+          "#",
+          " kayıt daha gösterilmiyor."
+        ]
+      }
+    ]
+  ],
+  "3/mPN1": [
+    "Başlıksız bileşen"
+  ],
+  "3Bd/u+": [
+    [
+      "hiddenReplies",
+      "plural",
+      {
+        "one": [
+          "#",
+          " yanıt"
+        ],
+        "other": [
+          "#",
+          " yanıt"
+        ]
+      }
+    ]
+  ],
+  "3T+geK": [
+    [
+      "label"
+    ],
+    " · sürüm ",
+    [
+      "versionNumber"
+    ]
+  ],
+  "3dU/av": [
+    "İçerik türünü düzenle"
+  ],
+  "3iQloa": [
+    "“",
+    [
+      "0"
+    ],
+    "” ve alt öğeleri bu menüden kaldırılacak. Bu işlem geri alınamaz."
+  ],
+  "3vpVnj": [
+    "Geçerli bir düzenli ifade girin."
+  ],
+  "3yRyIw": [
+    [
+      "list"
+    ],
+    " +",
+    [
+      "more"
+    ]
+  ],
+  "41gLhU": [
+    "Kaynaktan farklı bir hedef girin."
+  ],
+  "42qylb": [
+    "Yönetici"
+  ],
+  "46YgRZ": [
+    "Alta blok ekle"
+  ],
+  "49rpnf": [
+    "TypeScript"
+  ],
+  "4DLZUa": [
+    "Yayından kaldır"
+  ],
+  "4Ml90q": [
+    "SEO"
+  ],
+  "4euLF7": [
+    "“",
+    [
+      "label"
+    ],
+    "” alanına öğe ekle"
+  ],
+  "4fHN9Q": [
+    "Yorum kaydedilemedi"
+  ],
+  "4lQCk/": [
+    "Kaydedilmemiş düzenlemeleriniz bir kurtarma sürümünde saklanıyor. Başkalarıyla birlikte düzenlemek için sayfayı yeniden yükleyin."
+  ],
+  "4lvGWf": [
+    "Bu blok türü artık bu alana eklenemiyor. Bloğu silerseniz geri yükleyemezsiniz."
+  ],
+  "4oakKm": [
+    "smtp.example.com"
+  ],
+  "4zoUe2": [
+    "Bu bloğa henüz yorum eklenemiyor"
+  ],
+  "5+/68j": [
+    "Bu yönlendirme zaten silinmiş."
+  ],
+  "59Yd3D": [
+    "Site adınız"
+  ],
+  "5adgpS": [
+    "2 veya daha büyük bir tam sayı girin."
+  ],
+  "5amG4X": [
+    "Ayarları göster"
+  ],
+  "5b1PT3": [
+    "Bir saat girin"
+  ],
+  "5eSw2y": [
+    "İçeriğin tamamı"
+  ],
+  "5h3GgV": [
+    "Çevrim dışısınız"
+  ],
+  "5i7Ipf": [
+    "Kenar çubuğundaki öğeyi, komut paletindeki bağlantıyı, kontrol panelindeki hızlı işlemi ve İçerik kartındaki satırı kaldırır. İçerik kayıtlarına URL, API ve eklentiler üzerinden erişilebilir."
+  ],
+  "5lLGxe": [
+    "Bu düzenleyicinin koruyamadığı biçimlendirme içeriyor."
+  ],
+  "5qAMoV": [
+    "Örnek yazı ve kategoriyle başlayın. Yeni siteler için önerilir."
+  ],
+  "5wHyWo": [
+    "Test ortamına dön"
+  ],
+  "6/dCYd": [
+    "Genel bakış"
+  ],
+  "63niL6": [
+    "Bilinmeyen kullanıcı"
+  ],
+  "6Aih4U": [
+    "Çevrimdışı"
+  ],
+  "6G45fl": [
+    "Eklentinin önerdiği değer bu düzenleyicide yüklenemiyor."
+  ],
+  "6GtJc4": [
+    "Sunucu adresi ve kullanıcı adı zorunludur."
+  ],
+  "6HoH6F": [
+    "Bu blok silindiği için değişiklikleriniz kaydedilemez."
+  ],
+  "6MuJ9z": [
+    [
+      "label"
+    ],
+    " (azalan sıra)"
+  ],
+  "6QsDsr": [
+    "Geçerli parolayı korumak için boş bırakın"
+  ],
+  "6TGIsL": [
+    "MDX"
+  ],
+  "6Ubeca": [
+    [
+      "moved"
+    ],
+    " taşındı. Konum ",
+    [
+      "position"
+    ],
+    "/",
+    [
+      "total"
+    ]
+  ],
+  "6WKlSm": [
+    "Varsayılan"
+  ],
+  "6kt/Ns": [
+    "Seçim işlemleri"
+  ],
+  "6oh7uv": [
+    "Yukarıya blok ekle"
+  ],
+  "6pSGiA": [
+    "Yorumu alanın tamamına ekleyin."
+  ],
+  "6pu0Dg": [
+    "SMTP parolası, veritabanına kaydedilmeden önce şifrelenir. Kayıtlı parolayı kullanmaya devam etmek için alanı boş bırakın."
+  ],
+  "6vJh2J": [
+    "Geçerli bir saat girin"
+  ],
+  "6vxLZM": [
+    "Yayımlanmamış değişikliklerin ne zaman yayına alınacağını seçin."
+  ],
+  "7+vA7a": [
+    "Katılım sağlanamadı. Yeniden deneyin."
+  ],
+  "775jFv": [
+    "Dosyaları medya kütüphanesinde bir klasörde gruplayın."
+  ],
+  "79BopM": [
+    "İlk kayıtta sitede görünmeyen bir taslak oluşturulur. Ardından taslağı yayımlayabilirsiniz."
+  ],
+  "7MuXko": [
+    "Kişisel"
+  ],
+  "7YbJgV": [
+    "Bir alan adı girin."
+  ],
+  "7fVyHR": [
+    "Sürükleyin veya <0>Alt <1/></0> ya da <2>Alt <3/></2> tuşlarına basın"
+  ],
+  "7gbY7g": [
+    "SMTP parolasını girin"
+  ],
+  "7jTlsu": [
+    "Ruby"
+  ],
+  "7sNhEz": [
+    "Kullanıcı adı"
+  ],
+  "7sv2e6": [
+    [
+      "0"
+    ],
+    " yönlendirmesini etkinleştir"
+  ],
+  "7vKYqp": [
+    "(düzenlendi)"
+  ],
+  "8059nw": [
+    "Bu içeriğin ne zaman yayımlanacağını seçin."
+  ],
+  "8F1i42": [
+    "Sayfa bulunamadı"
+  ],
+  "8T3rAb": [
+    "Yorum silinemedi"
+  ],
+  "8UhBIM": [
+    [
+      "toFix",
+      "plural",
+      {
+        "one": [
+          "#",
+          " sorun düzeltilmeli. Soruna git"
+        ],
+        "other": [
+          "#",
+          " sorun düzeltilmeli. Sonraki soruna git"
+        ]
+      }
+    ]
+  ],
+  "8W/ILN": [
+    "XML"
+  ],
+  "8ZsakT": [
+    "Parola"
+  ],
+  "8vETh9": [
+    "Göster"
+  ],
+  "8z7tp4": [
+    "Geçersiz bağlantı noktası"
+  ],
+  "98uiM9": [
+    "Yazar bilgilerinde bu alanın nasıl doldurulacağını değiştirin."
+  ],
+  "9Bxub0": [
+    "Ayarları gizle"
+  ],
+  "9M2CU4": [
+    "AT Protocol ile oturum açma işlemi başlatılamadı"
+  ],
+  "9Q6UKX": [
+    "YouTube"
+  ],
+  "9bnP+T": [
+    "Bu öğenin etiketini, bağlantısını ve menüdeki yerini değiştirin."
+  ],
+  "9oK9Zc": [
+    "“",
+    [
+      "0"
+    ],
+    "” bu bileşen alanından kaldırılacak. Bu işlem geri alınamaz."
+  ],
+  "9zWebh": [
+    "Seçtiğiniz saat, saat diliminizde geçerli değil"
+  ],
+  "A/7gxn": [
+    [
+      "confirmName"
+    ],
+    " silinsin mi?"
+  ],
+  "A1CyH/": [
+    "Örneğin Deniz Yılmaz"
+  ],
+  "Add a question with an answer written by the editor.": [
+    "Editörün düzenlediği bir soru ve cevabını ekleyin."
+  ],
+  "Ai2U7L": [
+    "Sunucu"
+  ],
+  "Akzt5t": [
+    [
+      "when"
+    ],
+    ", ",
+    [
+      "author"
+    ]
+  ],
+  "Always visible": [
+    "Her zaman görünür"
+  ],
+  "Answer": [
+    "Cevap"
+  ],
+  "Autoresponder body": [
+    "Otomatik yanıt metni"
+  ],
+  "Autoresponder subject": [
+    "Otomatik yanıtın konusu"
+  ],
+  "Autoresponder subject and body are required": [
+    "Otomatik yanıtın konusu ve metni zorunludur"
+  ],
+  "B2Zb/F": [
+    "JSON"
+  ],
+  "B6gYSi": [
+    "Her seçeneği yalnızca bir kez yazın."
+  ],
+  "BD3iSb": [
+    "Bu içeriğin sürüm geçmişinde bulabilirsiniz."
+  ],
+  "BI+YDh": [
+    "Yorumlar yenilenemedi"
+  ],
+  "BgEycd": [
+    "Doğrudan TLS"
+  ],
+  "BnzN96": [
+    "İçerik taslak olarak kalır. Ziyaretçiler içeriği yeniden yayımladığınızda görebilir."
+  ],
+  "BqNnoJ": [
+    "En fazla 200 seçenek kullanın."
+  ],
+  "C0jnKL": [
+    [
+      "fieldLabel"
+    ],
+    " kaldırıldı"
+  ],
+  "C6+ZRl": [
+    "Biri"
+  ],
+  "CMTz4o": [
+    "En az karakter sayısı"
+  ],
+  "CP2vX2": [
+    "Başlık yazın."
+  ],
+  "CPO+El": [
+    "25 numaralı bağlantı noktası desteklenmiyor"
+  ],
+  "Callout": [
+    "Vurgu kutusu"
+  ],
+  "CcwxWi": [
+    "Bileşen silindi"
+  ],
+  "Cko536": [
+    "Azalan"
+  ],
+  "CoBfKA": [
+    "Başka bir ilişki bu URL kısa adını zaten kullanıyor. Başka bir kısa ad girin."
+  ],
+  "Condition operator": [
+    "Koşul işleci"
+  ],
+  "Condition value": [
+    "Koşul değeri"
+  ],
+  "CtG4lx": [
+    [
+      "max"
+    ],
+    " veya daha küçük bir sayı girin."
+  ],
+  "CuoNxf": [
+    "Oturuma katılınıyor…"
+  ],
+  "CwRQi+": [
+    "Bu yazar bilgisi, kullanıldığı içeriklerden kaldırılır."
+  ],
+  "D+ga9m": [
+    "https://, http://, mailto:, tel:, / veya # ile başlayan bir URL girin."
+  ],
+  "D//XVG": [
+    "Yeni içerik"
+  ],
+  "D7WJHr": [
+    [
+      "minimum",
+      "plural",
+      {
+        "one": [
+          "En az ",
+          "#",
+          " karakter kullanın"
+        ],
+        "other": [
+          "En az ",
+          "#",
+          " karakter kullanın"
+        ]
+      }
+    ]
+  ],
+  "D8sGaA": [
+    "Swift"
+  ],
+  "Daily digest": [
+    "Günlük özet"
+  ],
+  "DbcLr7": [
+    "Düzenleyicinin kenar çubuğu bölümleri"
+  ],
+  "DeCwoC": [
+    [
+      "dayLabel"
+    ],
+    ", ",
+    [
+      "entries"
+    ]
+  ],
+  "Default value": [
+    "Varsayılan değer"
+  ],
+  "Digest hour (UTC)": [
+    "Özet gönderim saati (UTC)"
+  ],
+  "DjECRV": [
+    "Bash"
+  ],
+  "Does not equal": [
+    "Eşit değil"
+  ],
+  "DwuoH0": [
+    "Facebook"
+  ],
+  "Dwv1LI": [
+    "Ziyaretçiler siteye erişebilir. Arama motorlarından siteyi dizine eklememeleri istenir. Siteniz arama sonuçlarında yer almaya hazır olduğunda yayına alın."
+  ],
+  "E+pFSe": [
+    "SMTP, sunucudaki ortam değişkenleriyle yapılandırılır."
+  ],
+  "E8PhG1": [
+    "Bu menü için yeni bir ad yazın."
+  ],
+  "ECMS blocks": [
+    "ECMS blokları"
+  ],
+  "EHE25F": [
+    "Bu alan adı zaten listede. Başka bir alan adı girin."
+  ],
+  "EK3xx/": [
+    "İçerik araması şu anda kullanılamıyor. Bir URL yapıştırın."
+  ],
+  "EnaNq6": [
+    "Alanın hangi tür içerik barındıracağını seçin."
+  ],
+  "EobqVm": [
+    [
+      "tabEntryTitle"
+    ],
+    " · ",
+    [
+      "itemLabel"
+    ],
+    " düzenle"
+  ],
+  "Equals": [
+    "Eşit"
+  ],
+  "FBknns": [
+    "HTML"
+  ],
+  "FODtFi": [
+    "E-posta adresi yazın."
+  ],
+  "FY3DEc": [
+    "Bileşen oluşturulamadı"
+  ],
+  "FaFb6G": [
+    [
+      "name"
+    ],
+    " · Düzenlenen alan: ",
+    [
+      "field"
+    ]
+  ],
+  "FbxYaI": [
+    "İçerik listesinde hangi tarihin gösterileceğini seçin."
+  ],
+  "Fhpop2": [
+    "Bileşen silinsin mi?"
+  ],
+  "Fp+6rV": [
+    "Yazarlar"
+  ],
+  "G6zfrF": [
+    "Yanıt adresi"
+  ],
+  "GDjd3Y": [
+    "Bu içerik çöp kutusuna taşındı veya silindi. Düzenlemeleriniz hâlâ bu sayfada."
+  ],
+  "GSHB2m": [
+    "Bileşen türleri alınamadı"
+  ],
+  "GkU1SC": [
+    [
+      "label"
+    ],
+    " işlemleri"
+  ],
+  "Gsku1d": [
+    "Bileşen içeriğini yazın…"
+  ],
+  "H9Tjh6": [
+    [
+      "name"
+    ],
+    " silindi"
+  ],
+  "HC7flO": [
+    "Tarih seçin"
+  ],
+  "HDrjqv": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "Buradaki ",
+          "#",
+          " kişiyi göster"
+        ],
+        "other": [
+          "Buradaki ",
+          "#",
+          " kişiyi göster"
+        ]
+      }
+    ]
+  ],
+  "HK8qfR": [
+    "Çöp kutusuna taşınıyor…"
+  ],
+  "HM5aeT": [
+    [
+      "label"
+    ],
+    ": ",
+    [
+      "value"
+    ]
+  ],
+  "Heading": [
+    "Başlık"
+  ],
+  "Help text": [
+    "Yardım metni"
+  ],
+  "HgB+Ud": [
+    "Bu e-posta adresini başka bir kullanıcı kullanıyor. Farklı bir adres girin."
+  ],
+  "Highlight a note inside the article.": [
+    "Yazıdaki bir bilgiyi belirginleştirin."
+  ],
+  "Hk3tKf": [
+    "Yönlendirmeyi devre dışı bırak: ",
+    [
+      "0"
+    ]
+  ],
+  "HpK/8d": [
+    "Yeniden yükle"
+  ],
+  "HzdcX3": [
+    "E-posta sağlayıcısını yapılandırın, gönderim sürecinin durumunu görüntüleyin ve test e-postaları gönderin"
+  ],
+  "I0X6aq": [
+    "Svelte"
+  ],
+  "I1VuHA": [
+    "En fazla 200 karakter kullanın."
+  ],
+  "IF7Wj3": [
+    "“",
+    [
+      "label"
+    ],
+    "” öğesi bırakıldı."
+  ],
+  "IGYbzW": [
+    "Geçerli bir tarih seçin"
+  ],
+  "IGeWgp": [
+    [
+      "label"
+    ],
+    " ara veya oluştur"
+  ],
+  "IN5ImF": [
+    "Arama motoru doğrulaması"
+  ],
+  "IYew11": [
+    [
+      "toFix",
+      "plural",
+      {
+        "one": [
+          "#",
+          " sorun düzeltilmeli"
+        ],
+        "other": [
+          "#",
+          " sorun düzeltilmeli"
+        ]
+      }
+    ]
+  ],
+  "IagCbF": [
+    "URL"
+  ],
+  "IgvW2m": [
+    "Henüz kaydedilmedi"
+  ],
+  "IjudtC": [
+    [
+      "label"
+    ],
+    " ",
+    [
+      "position"
+    ]
+  ],
+  "IlOSb5": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " istek"
+        ],
+        "other": [
+          "#",
+          " istek"
+        ]
+      }
+    ]
+  ],
+  "ImOQa9": [
+    "Yanıtla"
+  ],
+  "Is empty": [
+    "Boş"
+  ],
+  "Is filled": [
+    "Dolu"
+  ],
+  "IvxI7y": [
+    [
+      "state"
+    ],
+    ", ",
+    [
+      "lateness"
+    ],
+    " gecikmeli, ",
+    [
+      "time"
+    ],
+    ":"
+  ],
+  "J+VKD+": [
+    [
+      "0"
+    ],
+    " bileşen alanını sil"
+  ],
+  "J28zul": [
+    "Bağlanıyor…"
+  ],
+  "J4LjD0": [
+    "Sosyal medya ayarları"
+  ],
+  "J9GiDO": [
+    "Yeni bir ",
+    [
+      "singularLabel"
+    ],
+    " oluşturmak için yukarıya bir ad yazın."
+  ],
+  "JDTwEq": [
+    "Gezinmeyi sıfırla"
+  ],
+  "JMN/Cx": [
+    "C#"
+  ],
+  "JYRKpN": [
+    "Tema ayrıntıları"
+  ],
+  "JeXWIK": [
+    "Arama motorlarına açık"
+  ],
+  "Jf18bl": [
+    [
+      "label"
+    ],
+    " taşındı. Konum ",
+    [
+      "position"
+    ],
+    "/",
+    [
+      "count"
+    ],
+    "."
+  ],
+  "Jk6x2R": [
+    "Tüm koleksiyonlar için geçerlidir. Koleksiyonun kullanmadığı bölümler atlanır."
+  ],
+  "JoCHlr": [
+    [
+      "name"
+    ],
+    " taşınıyor. ",
+    [
+      "total"
+    ],
+    " öğe arasında hedef ",
+    [
+      "position"
+    ],
+    ". sıra"
+  ],
+  "JzCKGh": [
+    "Bileşen alanı oluşturulamadı"
+  ],
+  "JzrlfN": [
+    "Bir kaynak yolu girin."
+  ],
+  "K5+3xg": [
+    "Daveti kabul et"
+  ],
+  "KOi6OS": [
+    "Bahsedilebilecek kişiler bulunamadı"
+  ],
+  "KSSdUc": [
+    "Kaydedilmemiş düzenlemeleriniz korunamadı"
+  ],
+  "KZ7rrt": [
+    "EmDash’e bağlanılamıyor"
+  ],
+  "KZTDgt": [
+    "Test e-postası şu adrese gönderildi: ",
+    [
+      "to"
+    ]
+  ],
+  "KaIGOj": [
+    [
+      "copied"
+    ],
+    " kopyalandı"
+  ],
+  "KcRFkj": [
+    "Yeniden çevrim içi olduğunuzda başkalarının düzenlemeleri burada görünür."
+  ],
+  "KcTh37": [
+    "Bu filtrelerle eşleşen yönlendirme yok"
+  ],
+  "KmFagX": [
+    "Bir ad yazın."
+  ],
+  "Kn/iSM": [
+    "https://example.com gibi tam bir URL girin."
+  ],
+  "KruUWz": [
+    "Tek bir / ile başlayan bir yol girin."
+  ],
+  "Kx2DqC": [
+    "Editör yan paneli"
+  ],
+  "L85WcV": [
+    "Kısa adres"
+  ],
+  "LCyGLJ": [
+    "Kenar çubukları"
+  ],
+  "LRLKnQ": [
+    "Çözümlenenleri gizle"
+  ],
+  "LYh6LO": [
+    "Yazı türü, menüler ve sayfa düzeni hazır gelir. Kendi içeriğinizi ekleyebilirsiniz."
+  ],
+  "LZ/RR5": [
+    "Başka bir alan bu URL kısa adını zaten kullanıyor. Başka bir kısa ad girin."
+  ],
+  "LaDNU5": [
+    [
+      "0"
+    ],
+    " için video oynatıcı"
+  ],
+  "LiXh11": [
+    "0 veya daha büyük bir tam sayı girin."
+  ],
+  "Lwq9vr": [
+    "Bu içeriğin canlı sürümüne bağlanılıyor."
+  ],
+  "M3n37D": [
+    "Değişiklikleriniz kaydedilemediği için işlem çalıştırılmadı. Yeniden deneyin."
+  ],
+  "M6Uejz": [
+    "Vue"
+  ],
+  "M7SqjM": [
+    "Yeniden aç"
+  ],
+  "M8OJ5W": [
+    "Bu alana henüz bileşen eklenmedi."
+  ],
+  "MB6Bs/": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " alan"
+        ],
+        "other": [
+          "#",
+          " alan"
+        ]
+      }
+    ]
+  ],
+  "MBjVHY": [
+    "Bu sayfayı görüntülemek için yönetici yetkisi gerekir."
+  ],
+  "MFOH6Z": [
+    "Yeni içerik"
+  ],
+  "MiuXlj": [
+    [
+      "title"
+    ],
+    " ile ilgili işlemler"
+  ],
+  "MtKgDf": [
+    "Üst bölüm afişi"
+  ],
+  "MuDTSp": [
+    "Siteniz yayında"
+  ],
+  "MzM+1P": [
+    "Siteyi yayına alana kadar arama motorlarından gizlenir"
+  ],
+  "N7JGe8": [
+    "Kenar çubuğu düzeni kaydedilemedi"
+  ],
+  "N9uren": [
+    "Bölümü düzenle"
+  ],
+  "NO2FUE": [
+    "Site durumu"
+  ],
+  "NQ5wGz": [
+    "En az ",
+    [
+      "min"
+    ],
+    " değerinde bir sayı girin."
+  ],
+  "NRI3Xq": [
+    "xxxx xxxx xxxx xxxx xxxx xxxx"
+  ],
+  "NSE2y+": [
+    "Bir hedef yolu girin."
+  ],
+  "Note": [
+    "Not"
+  ],
+  "NwMcFG": [
+    "Düzenlemeleriniz hâlâ bu sayfada. Başkalarıyla birlikte düzenlemek için sayfayı yeniden yükleyin."
+  ],
+  "O/QYzP": [
+    "Yorumlar yüklenemedi"
+  ],
+  "O0VguC": [
+    "Kaydetmeye devam etmek için ",
+    [
+      "block"
+    ],
+    " bloğundaki ",
+    [
+      "field"
+    ],
+    " alanını düzeltin."
+  ],
+  "O19t+D": [
+    "Bağlantı noktası 1 ile 65535 arasında olmalıdır."
+  ],
+  "O4bwno": [
+    "Yorum düzenlenemedi"
+  ],
+  "O5WDyE": [
+    [
+      "author"
+    ],
+    " adlı kullanıcının yorumu için işlemler"
+  ],
+  "O6H89R": [
+    "Çözüldü"
+  ],
+  "OGD8MV": [
+    "Değişikliklerimi kopyala"
+  ],
+  "OJQGfr": [
+    "Yorum silindi"
+  ],
+  "OMdNiD": [
+    "Sürüm bulunamadı: ",
+    [
+      "revisionId"
+    ]
+  ],
+  "OQTmqw": [
+    "Aşağıya öğe ekle"
+  ],
+  "ORyn5w": [
+    "En alta taşı"
+  ],
+  "OTY+d9": [
+    "Paylaşım görseli için URL gerekli"
+  ],
+  "OUCIe5": [
+    "Örnek içerikle başla"
+  ],
+  "OaA1KC": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " sürüm"
+        ],
+        "other": [
+          "#",
+          " sürüm"
+        ]
+      }
+    ]
+  ],
+  "OlAl5i": [
+    "Tümünü genişlet"
+  ],
+  "P2Yhga": [
+    "Gönderen e-posta adresi"
+  ],
+  "P41Qo0": [
+    "Metne git"
+  ],
+  "PAQ7cj": [
+    "Kaydedilmemiş düzenlemeleriniz bir kurtarma sürümünde"
+  ],
+  "PNAf7w": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "Yayın planı kaldırılır ve içerik hemen yayımlanır."
+        ],
+        "other": [
+          "Yayın planları kaldırılır ve içerikler hemen yayımlanır."
+        ]
+      }
+    ]
+  ],
+  "Peyx+e": [
+    "Bu adı başka bir menü kullanıyor. Farklı bir ad girin."
+  ],
+  "Placeholder": [
+    "Yer tutucu"
+  ],
+  "PuDL/n": [
+    "E-posta ayarları kaydedildi"
+  ],
+  "Q8j6Q5": [
+    [
+      "siteName"
+    ],
+    " sitesine hoş geldiniz!"
+  ],
+  "QGu6P0": [
+    [
+      "hiddenRejectionCount",
+      "plural",
+      {
+        "one": [
+          "#",
+          " kayıt daha göster"
+        ],
+        "other": [
+          "#",
+          " kayıt daha göster"
+        ]
+      }
+    ]
+  ],
+  "QYh42R": [
+    "Bir sayı girin."
+  ],
+  "Qft4yD": [
+    "İçerik kaydına katılınıyor"
+  ],
+  "Qif0hd": [
+    "Bu yorum, dizideki tek yorumdur. Yorumu silerseniz dizi de silinir. Bu işlem geri alınamaz."
+  ],
+  "Question": [
+    "Soru"
+  ],
+  "Question and answer": [
+    "Soru ve cevap"
+  ],
+  "R7/pym": [
+    "Bir URL girin."
+  ],
+  "RDjuBN": [
+    "Kurulum"
+  ],
+  "RU3w66": [
+    "sıralanabilir"
+  ],
+  "RVWz5F": [
+    "Görüntülüyor"
+  ],
+  "Re8ToK": [
+    [
+      "label"
+    ],
+    " taşınmak üzere seçildi. Konum ",
+    [
+      "position"
+    ],
+    "/",
+    [
+      "count"
+    ],
+    "."
+  ],
+  "RkXlPZ": [
+    "GitHub"
+  ],
+  "RlLl3G": [
+    [
+      "0"
+    ],
+    " ile ilgili işlemler"
+  ],
+  "RySp6q": [
+    "Yorumları gizle"
+  ],
+  "S/E4g6": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " alanı kontrol edin"
+        ],
+        "other": [
+          "#",
+          " alanı kontrol edin"
+        ]
+      }
+    ]
+  ],
+  "S/RWqN": [
+    "Yorum"
+  ],
+  "S4Ubfr": [
+    "Üste öğe ekle"
+  ],
+  "S8Yqbl": [
+    "Ekle"
+  ],
+  "SBWpbn": [
+    "SBOM"
+  ],
+  "SJmfuf": [
+    "Site adı"
+  ],
+  "SYFtze": [
+    [
+      "firstName"
+    ],
+    ", ",
+    [
+      "siteName"
+    ],
+    " sitesine hoş geldiniz!"
+  ],
+  "Sc8PMh": [
+    "Rust"
+  ],
+  "Send a daily summary to the notification recipients instead of an email for each submission. Email must be configured.": [
+    "Bildirim alıcılarına her gönderim için ayrı e-posta yerine günlük özet gönderin. Bu seçenek için e-posta ayarları yapılandırılmalıdır."
+  ],
+  "Send a reply to the first email field in the form. Email must be configured.": [
+    "Formdaki ilk e-posta alanına girilen adrese yanıt gönderin. E-posta ayarlarının yapılandırılmış olması gerekir."
+  ],
+  "Send an autoresponder": [
+    "Otomatik yanıt gönder"
+  ],
+  "Sf7Deb": [
+    "Nasıl başlamak istersiniz?"
+  ],
+  "Show when field": [
+    "Görünürlüğü belirleyen alan"
+  ],
+  "Site guide": [
+    "Sistem tanıtımı"
+  ],
+  "StNbtE": [
+    "Bileşen alanı silinemedi"
+  ],
+  "Sw/uW7": [
+    "Görüntülenen yorumlar güncel olmayabilir."
+  ],
+  "Sy2dpd": [
+    "Kenar çubuklarınız kaydedilemedi"
+  ],
+  "SyPBts": [
+    [
+      "name"
+    ],
+    " taşınmadı"
+  ],
+  "SyrfL1": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "Ziyaretçiler bu içeriği hemen görebilecek."
+        ],
+        "other": [
+          "Ziyaretçiler bu içerikleri hemen görebilecek."
+        ]
+      }
+    ]
+  ],
+  "TArzUY": [
+    "Yönetim paneli güncellendi"
+  ],
+  "TFbWoV": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "#",
+          " öğe taslağa alınsın mı?"
+        ],
+        "other": [
+          "#",
+          " öğe taslağa alınsın mı?"
+        ]
+      }
+    ]
+  ],
+  "TPJQ8d": [
+    "Site hazırlık moduna alındı"
+  ],
+  "Tfspdu": [
+    "CSS"
+  ],
+  "TijSDz": [
+    "Bu sitedeki veya başka bir sitedeki herhangi bir sayfaya adresini kullanarak bağlantı verin."
+  ],
+  "TvXaMW": [
+    "Bu içerik kaydındaki kişiler"
+  ],
+  "U+w/3X": [
+    "Giden tüm e-postaları iletecek sağlayıcıyı seçip yapılandırın."
+  ],
+  "U2vXeC": [
+    "Örtük TLS (bağlantı noktası 465)"
+  ],
+  "UBBCJ8": [
+    "“",
+    [
+      "collection"
+    ],
+    "” koleksiyonu bulunamadı"
+  ],
+  "UM4Cr2": [
+    "Cloudflare Workers ortamında bir Worker kendi alan adına erişemediğinde denetim başarısız olabilir. Yeni adresi tarayıcıda açın. Adresi yine de kullanmayı seçmeden önce adresin değişmediğini ve bu sitenin açıldığını doğrulayın."
+  ],
+  "UN1BeY": [
+    "Bileşen alanı silindi"
+  ],
+  "UQvDjm": [
+    [
+      "moved"
+    ],
+    " zaten en sonda"
+  ],
+  "UYUgdb": [
+    "Sıra"
+  ],
+  "Unnamed field": [
+    "Adsız alan"
+  ],
+  "Uqvj39": [
+    "Yoldaki yüzde kodlamasını düzeltin."
+  ],
+  "Urn4QX": [
+    "Bileşeni bir alana sürükleyin veya ilgili alandan seçip ekleyin."
+  ],
+  "V0ajAu": [
+    [
+      "name"
+    ],
+    " bu içerik kaydını değiştirdi"
+  ],
+  "V7EOAq": [
+    "İçeriği düzenleme yetkisi olan biri içeriği kaydettikten sonra bu bloğa yorum eklenebilir."
+  ],
+  "VAcecG": [
+    "Başka bir bölüm bu URL kısa adını zaten kullanıyor. Başka bir kısa ad girin."
+  ],
+  "VeiCYA": [
+    "Yazmaya devam edebilirsiniz. Değişiklikleriniz bu sekmede tutulur ve tekrar çevrimiçi olduğunuzda kaydedilir. Bu yüzden sekmeyi açık tutun. Bağlantınız geri gelene kadar yayımlayamaz veya önizleyemezsiniz."
+  ],
+  "Vesjvv": [
+    "Kayıtlı medya kimliği paylaşım bağlantılarında çalışmayabilir. Bu dosyayı paylaşımlarda kullanmak için görselin URL’sini kaydedin."
+  ],
+  "Vq6wxE": [
+    "EmDash’e yeniden erişilebildiğinde başkalarının düzenlemeleri burada görünür."
+  ],
+  "VqWXpV": [
+    "Yerleştirmek istediğiniz içeriğin adresini yapıştırın."
+  ],
+  "Vs0gss": [
+    "Her yazarın doldurabileceği bir alan ekleyin. Örneğin, meslek unvanı."
+  ],
+  "W6AGzV": [
+    [
+      "label"
+    ],
+    " öğesinin altına blok ekle"
+  ],
+  "WDY3CJ": [
+    "name@example.com gibi geçerli bir e-posta adresi girin."
+  ],
+  "WWnwKI": [
+    "Zamanlanmış içerik yayımlanmadı"
+  ],
+  "WWy8TN": [
+    "Üst"
+  ],
+  "Webhook URL (optional)": [
+    "Webhook URL’si (isteğe bağlı)"
+  ],
+  "WlzdeM": [
+    "100 veya daha küçük bir sayı girin."
+  ],
+  "WtSHA2": [
+    "E-posta ayarları kaydedilemedi"
+  ],
+  "WvHsqS": [
+    "“",
+    [
+      "id"
+    ],
+    "” teması bulunamadı"
+  ],
+  "XWBJCf": [
+    "Örnek yazı olmadan başla"
+  ],
+  "XixV93": [
+    "Yayın durumu veya yayın planı değiştirildi ya da taslağın yerine başka bir sürüm kondu."
+  ],
+  "XvyKM4": [
+    "Yorum dizisi güncellenemedi"
+  ],
+  "YMJdUY": [
+    "SMTP"
+  ],
+  "YYbfKy": [
+    "v",
+    [
+      "0"
+    ]
+  ],
+  "YYj1oc": [
+    "Yorum eklenemedi"
+  ],
+  "Yi3eXi": [
+    "En az bir seçenek ekleyin."
+  ],
+  "YuY82G": [
+    "Bu kısa adres kullanılıyor. Başka bir adres yazın."
+  ],
+  "Z3gPqE": [
+    "Bu içeriği açtığınızdan beri EmDash veya içerik alanları değişti."
+  ],
+  "ZF22Ji": [
+    "Yazmaya devam edebilirsiniz. Düzenlemeleriniz bu sekmede kalır ve EmDash’e yeniden erişildiğinde kaydedilir. Sekmeyi açık tutun. O zamana kadar yayımlama ve önizleme yapılamaz."
+  ],
+  "ZFAnQp": [
+    "Gezinme ve düzenleyici kenar çubuklarında nelerin hangi sırayla gösterileceğini seçin"
+  ],
+  "ZJSXmz": [
+    "Yoldaki .. bölümlerini kaldırın."
+  ],
+  "ZePGHc": [
+    [
+      "label"
+    ],
+    " alanına göre artan sırada sırala"
+  ],
+  "ZfVDhL": [
+    "C++"
+  ],
+  "Zfkr9e": [
+    "SMTP, yönetim panelinden yapılandırılır. Parola veritabanında şifrelenir."
+  ],
+  "ZmWJqk": [
+    "TOML"
+  ],
+  "ZrBcR+": [
+    [
+      "others",
+      "plural",
+      {
+        "one": [
+          "#",
+          " kişi daha"
+        ],
+        "other": [
+          "#",
+          " kişi daha"
+        ]
+      }
+    ]
+  ],
+  "Zu7pXF": [
+    "Bir öğeyi tutmak için Boşluk veya Enter tuşuna basın. Öğeyi yukarı ve aşağı ok tuşlarıyla taşıyın. Bırakmak için Boşluk veya Enter, iptal etmek için Esc tuşuna basın. Alt tuşuyla birlikte yukarı veya aşağı oka basmak öğeyi hemen bir sıra taşır."
+  ],
+  "Zw6ISu": [
+    "PHP"
+  ],
+  "aKEHLj": [
+    "Hazırlık modu"
+  ],
+  "aKa+70": [
+    "Bir ilişki seçin."
+  ],
+  "aNTu6D": [
+    "Görsel URL’sini kaydet"
+  ],
+  "aa0LJz": [
+    [
+      "label"
+    ],
+    " ara veya oluştur…"
+  ],
+  "aemBRq": [
+    "Sağlayıcı"
+  ],
+  "ahRW/X": [
+    "Görsel açıklaması ekle"
+  ],
+  "aqcbYg": [
+    "Kaydetmeye devam etmek için ",
+    [
+      "block"
+    ],
+    " bloğunu düzeltin."
+  ],
+  "b+J0UQ": [
+    "Bu bloğun alanı yok."
+  ],
+  "b6Ii+N": [
+    [
+      "label"
+    ],
+    " ile ilgili yorum ekle"
+  ],
+  "b8A5lr": [
+    "Önceki düzenlemeleriniz korunamadı"
+  ],
+  "bKd4GQ": [
+    "Bu içerik kaydı hâlâ yükleniyor."
+  ],
+  "byDBGn": [
+    "Arama motorları bu siteyi dizine ekleyebilir. Örneğin siteyi yeniden yayına hazırlarken arama motorlarından tekrar gizlemek için hazırlık moduna dönün."
+  ],
+  "bzrMUe": [
+    [
+      "state"
+    ],
+    " · ",
+    [
+      "when"
+    ]
+  ],
+  "c8R9iA": [
+    "İçeriği düzenle"
+  ],
+  "cLrEuE": [
+    "em1.…"
+  ],
+  "cMVsGU": [
+    "noreply@example.com"
+  ],
+  "cSLWlp": [
+    "Yönetim paneli yeniden yükleniyor"
+  ],
+  "cYOmri": [
+    "Bir veya daha fazla bağlantı düğmesi ekle"
+  ],
+  "cmBqk0": [
+    "Metni seçip Yorum yap’a tıklayın veya içeriğin tamamına yorum ekleyin."
+  ],
+  "co7jQO": [
+    "“",
+    [
+      "id"
+    ],
+    "” eklentisi eklenti mağazasında bulunamadı"
+  ],
+  "csAdn5": [
+    "Bileşen alanı, sol kenar çubuğu gibi sitede bileşenlerin gösterildiği bir bölümdür."
+  ],
+  "ctPmlI": [
+    "Otomatik kaydetme duraklatıldı"
+  ],
+  "d/bW+Y": [
+    "Java"
+  ],
+  "d1PMeZ": [
+    "Yorum dizisi silinemedi"
+  ],
+  "d1vGeT": [
+    "example.com gibi bir alan adı girin."
+  ],
+  "d5g67y": [
+    "Bileşen güncellenemedi"
+  ],
+  "d8Vg49": [
+    "Bileşen alanı ekle"
+  ],
+  "dDyQ9B": [
+    [
+      "name"
+    ],
+    " çoğaltıldı"
+  ],
+  "dF6vP6": [
+    "Yayında"
+  ],
+  "dK3Z9j": [
+    "Bileşen"
+  ],
+  "dO2edy": [
+    "Gezinme ayarları sıfırlandı"
+  ],
+  "dhJ10k": [
+    "Bileşen yüklenemedi"
+  ],
+  "dhJN3N": [
+    "Yorumları göster"
+  ],
+  "dju7ks": [
+    "Gönderen e-posta adresi (isteğe bağlı)"
+  ],
+  "dmoPOu": [
+    "bileşen"
+  ],
+  "dqOhVL": [
+    "Bileşen alanı silinsin mi?"
+  ],
+  "e+RpCP": [
+    "Kaydol"
+  ],
+  "e3qUKL": [
+    [
+      "maxItems",
+      "plural",
+      {
+        "one": [
+          "Bu alana en fazla ",
+          "#",
+          " blok eklenebilir."
+        ],
+        "other": [
+          "Bu alana en fazla ",
+          "#",
+          " blok eklenebilir."
+        ]
+      }
+    ]
+  ],
+  "e4jSeT": [
+    "İçerik salt okunur olarak gösteriliyor. Çöp kutusundaki içerikleri oradan geri yükleyebilirsiniz."
+  ],
+  "eC4Sr+": [
+    "Yorum işlemleri"
+  ],
+  "eKHY3W": [
+    "Eklenti ayarları"
+  ],
+  "eV1PLq": [
+    "Geri yükleme sırasında değişen alanlara yazılanlar kaybolur."
+  ],
+  "ebQKK7": [
+    "Site"
+  ],
+  "ecms.block.required": [
+    "Bir değer girin."
+  ],
+  "ecms.setup.passkey.retry": [
+    "Geçiş anahtarı doğrulanamadı. Tekrar deneyin veya oturum açmak için yönetim sayfasını açın."
+  ],
+  "ef/S1U": [
+    "Bu adı kullanan başka bir sınıflandırma var. Başka bir ad yazın."
+  ],
+  "ehFUWk": [
+    "Etiketlenebilecek kişiler"
+  ],
+  "ekoaFo": [
+    "16:9"
+  ],
+  "etVTyW": [
+    "Yoast/RankMath"
+  ],
+  "f6Hub0": [
+    "Sırala"
+  ],
+  "fB620L": [
+    "En fazla ",
+    [
+      "formatted"
+    ],
+    " girin"
+  ],
+  "fGjIPQ": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "#",
+          " öğe yayımlansın mı?"
+        ],
+        "other": [
+          "#",
+          " öğe yayımlansın mı?"
+        ]
+      }
+    ]
+  ],
+  "fR7MGF": [
+    "support@example.com"
+  ],
+  "fYcpIK": [
+    "Birlikte düzenlemek için onlara katılın veya içeriği salt okunur olarak açın."
+  ],
+  "fjLsSr": [
+    "Menü öğesi silinsin mi?"
+  ],
+  "fn2WVu": [
+    "Düzeltilmesi gereken alanlar var"
+  ],
+  "g1mogq": [
+    "Gelişmiş: ",
+    [
+      "blockLabel"
+    ]
+  ],
+  "g4a0UA": [
+    "Menüyü düzenle"
+  ],
+  "g8uNNj": [
+    "Bir içerik türü seçin."
+  ],
+  "gCbBH+": [
+    "Sürümü düzenleyen kişiler alınamadı"
+  ],
+  "gLevHc": [
+    "Seçeneklerden birini seçin"
+  ],
+  "gNR+sJ": [
+    "+",
+    [
+      "more"
+    ]
+  ],
+  "gQtLII": [
+    "Kaydetme hatasını kapat"
+  ],
+  "gVi7YD": [
+    "Düzenleyicinin kenar çubuğu sıfırlandı"
+  ],
+  "gcfaLD": [
+    "STARTTLS"
+  ],
+  "gddbae": [
+    "job_title"
+  ],
+  "gggTBm": [
+    "LinkedIn"
+  ],
+  "gi7PTU": [
+    "İçerik kaydı yok"
+  ],
+  "h1Pkb3": [
+    "Bir koleksiyon seçin."
+  ],
+  "h3Rd2q": [
+    "test@example.com"
+  ],
+  "h3ct0c": [
+    "Düğmeler"
+  ],
+  "h51QFW": [
+    "YAML"
+  ],
+  "h9o+Mz": [
+    "Terim güncellendi"
+  ],
+  "hGWOzU": [
+    "Eklenti mağazası"
+  ],
+  "hJrmUB": [
+    "Filtreleri değiştirmeyi veya temizlemeyi deneyin."
+  ],
+  "hZ6znB": [
+    "Bağlantı noktası"
+  ],
+  "he3ygx": [
+    "Kopyala"
+  ],
+  "hfO3Xh": [
+    "Bu klasörü yeniden adlandırın veya silin."
+  ],
+  "hsM9zP": [
+    "Kurtarma sürümü kaydedilemedi"
+  ],
+  "hxCI73": [
+    "Bu alan ve içindeki tüm bileşenler silinecek. Bu işlem geri alınamaz."
+  ],
+  "hxjpaE": [
+    "Yan menüyü düzenle"
+  ],
+  "i+rN2j": [
+    "Bileşenler yeniden sıralanamadı"
+  ],
+  "i/JKLb": [
+    "Düzenlemeleriniz kaydedilince önizleme açılır"
+  ],
+  "i1oM1D": [
+    "STARTTLS (587 numaralı bağlantı noktası)"
+  ],
+  "i8CU1R": [
+    [
+      "itemLabel"
+    ],
+    " yayından kaldırılsın mı?"
+  ],
+  "iG7KNr": [
+    "Logo"
+  ],
+  "iUCDRB": [
+    "Davet şu adrese gönderildi: ",
+    [
+      "email"
+    ]
+  ],
+  "id6JKk": [
+    "EmDash düzenlemelerinizi birleştiremedi veya kurtarma sürümü olarak saklayamadı. Düzenlemeleriniz hâlâ bu sayfada."
+  ],
+  "ieQLlf": [
+    "Yeni içerik türü"
+  ],
+  "ijupPe": [
+    "JSX"
+  ],
+  "itT/cL": [
+    "Yorum silinemedi"
+  ],
+  "iu7tUI": [
+    "Gezinme yolu"
+  ],
+  "j2Yp4a": [
+    [
+      "label"
+    ],
+    " her zaman gösterilir"
+  ],
+  "j6CxtE": [
+    [
+      "hiddenCount",
+      "plural",
+      {
+        "one": [
+          "#",
+          " koleksiyon daha göster"
+        ],
+        "other": [
+          "#",
+          " koleksiyon daha göster"
+        ]
+      }
+    ]
+  ],
+  "jCKB/+": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " yorum kalıcı olarak silinsin mi? Bu işlem geri alınamaz."
+        ],
+        "other": [
+          "#",
+          " yorum kalıcı olarak silinsin mi? Bu işlem geri alınamaz."
+        ]
+      }
+    ]
+  ],
+  "jECwyV": [
+    "Bu blok türü için bir düzenleyici yok. Bloğun içeriği korunur."
+  ],
+  "jLXxGK": [
+    "https://example.com"
+  ],
+  "jS2X6L": [
+    "Bluesky/Atmosphere kullanıcı adınızla oturum açın"
+  ],
+  "jTHg7I": [
+    "“",
+    [
+      "0"
+    ],
+    "” koleksiyonu silinemedi. İçe aktarmadan önce ",
+    [
+      "body"
+    ],
+    " verisini ",
+    [
+      "action"
+    ],
+    " isteğiyle göndererek yeniden deneyin."
+  ],
+  "jaY7ka": [
+    "Yorum dizisi ve dizideki tüm yanıtlar silinir. Bu işlem geri alınamaz."
+  ],
+  "jgMVWt": [
+    [
+      "refusedFieldLabel"
+    ],
+    " alanındaki değişikliğiniz kaydedilmedi"
+  ],
+  "jsO9VG": [
+    "Katılım bekleniyor"
+  ],
+  "jtbUJc": [
+    [
+      "moved"
+    ],
+    " zaten ilk sırada"
+  ],
+  "jv6LGU": [
+    "Yorumların konumu güncellenemedi"
+  ],
+  "k8pHx9": [
+    "JavaScript"
+  ],
+  "kDmC2a": [
+    [
+      "state"
+    ],
+    ", ",
+    [
+      "time"
+    ],
+    ":"
+  ],
+  "kW44I0": [
+    [
+      "origin"
+    ],
+    " adresinin bu siteyi barındırdığı doğrulanamadı"
+  ],
+  "kWJmRL": [
+    "Siz"
+  ],
+  "kZZUSL": [
+    "Eklentinin sonucu bu düzenleyicinin gösteremediği biçimlendirme içerdiği için uygulanmadı."
+  ],
+  "kc+zZA": [
+    "Demo"
+  ],
+  "ke25Q3": [
+    "Yorum yazmak için aynı paragraf içinden bir metin seçin"
+  ],
+  "kjrq/8": [
+    "Daha fazla bilgi"
+  ],
+  "kl27kk": [
+    "Bu blok, türünün eski bir sürümünü kullandığı için bloğu sildikten sonra geri yükleyemezsiniz."
+  ],
+  "knreLx": [
+    "3:2"
+  ],
+  "krhUbU": [
+    "Terim oluşturuldu"
+  ],
+  "ktOF/q": [
+    "En düşük değere eşit veya ondan büyük bir üst sınır girin."
+  ],
+  "l3hdQ0": [
+    [
+      "label"
+    ],
+    " öğesinin sırasını değiştir"
+  ],
+  "lFP3br": [
+    "TSX"
+  ],
+  "lIjwYo": [
+    "Silinmiş kullanıcı"
+  ],
+  "lPlMTo": [
+    "Bu içeriği düzenleme yetkisi devralınamadı. Yeniden deneyin."
+  ],
+  "lT6EJz": [
+    "Sitenizi anlatan kısa bir açıklama"
+  ],
+  "lY64F4": [
+    "EmDash, katılmadan önce yaptığınız değişiklikleri kurtarma sürümü olarak kaydedemedi. Değişiklikleri kopyalayın veya yeniden deneyin."
+  ],
+  "laH9/9": [
+    "Seçim, yorum eklemek için çok uzun"
+  ],
+  "lhkkg/": [
+    "Son güncelleme (varsayılan)"
+  ],
+  "loE+dZ": [
+    "Kullanıcı bulunamadı: ",
+    [
+      "id"
+    ]
+  ],
+  "lp5tFf": [
+    "Bu içerik birlikte düzenleniyor"
+  ],
+  "ltPxNt": [
+    "Bileşen alanları alınamadı"
+  ],
+  "ltRxeQ": [
+    "587 (STARTTLS) veya 465 (örtük TLS) kullanın."
+  ],
+  "lyG0LW": [
+    "Grubun tam adı…"
+  ],
+  "m0azfq": [
+    "En fazla 63 karakter kullanın."
+  ],
+  "m7EBon": [
+    "Sihirli bağlantıyı doğrula"
+  ],
+  "mAnKHK": [
+    "“",
+    [
+      "label"
+    ],
+    "” öğesi toplam ",
+    [
+      "count"
+    ],
+    " öğe içinde ",
+    [
+      "position"
+    ],
+    ". sıraya bırakıldı."
+  ],
+  "mMW8tl": [
+    "Bu içerikte yayın tarihi olarak görünecek tarihi seçin."
+  ],
+  "mQmHhZ": [
+    "SBOM · ",
+    [
+      "0"
+    ]
+  ],
+  "mSOqav": [
+    "Eklemek için bırakın"
+  ],
+  "mX/isJ": [
+    "Dikey"
+  ],
+  "mZT1Nu": [
+    "SQL"
+  ],
+  "mZstfb": [
+    "Bileşen alanı oluşturuldu"
+  ],
+  "mc9NDr": [
+    "Gelecekteki bir zaman seçin"
+  ],
+  "meXvKf": [
+    "Bir klasör adı girin."
+  ],
+  "moKjup": [
+    ", "
+  ],
+  "myNfuo": [
+    "Görünecek adı yazın."
+  ],
+  "nJm+wK": [
+    "Kenar çubuklarınızda hangi öğelerin hangi sırada görüneceğini seçin. Düzeninizi yalnızca siz görürsünüz ve tüm tarayıcılarda aynıdır."
+  ],
+  "nMRwpF": [
+    "Bileşen başlığı"
+  ],
+  "nYD/Cq": [
+    "Artan"
+  ],
+  "nasPCC": [
+    "Sol kenar çubuğunda ve altbilgide görünen bileşenleri düzenleyin."
+  ],
+  "njJFtc": [
+    "Yorumu sil"
+  ],
+  "njvYzY": [
+    [
+      "0"
+    ],
+    " yönlendirmesine ilişkin işlemler"
+  ],
+  "ns+IDu": [
+    [
+      "maximum",
+      "plural",
+      {
+        "one": [
+          "En fazla ",
+          "#",
+          " karakter kullanın"
+        ],
+        "other": [
+          "En fazla ",
+          "#",
+          " karakter kullanın"
+        ]
+      }
+    ]
+  ],
+  "nu/1gP": [
+    "İptal edildi. ",
+    [
+      "label"
+    ],
+    ", ",
+    [
+      "count"
+    ],
+    " öğe arasında yeniden ",
+    [
+      "position"
+    ],
+    ". sırada."
+  ],
+  "nx1FEp": [
+    "Yorum dizisi"
+  ],
+  "o/AosV": [
+    "EmDash ",
+    [
+      "0"
+    ]
+  ],
+  "o3Li3j": [
+    "Değişiklikleriniz artık kaydedilmiyor."
+  ],
+  "o75oJr": [
+    "https://example.com/image.jpg"
+  ],
+  "o7AkQ0": [
+    "Çözülenleri göster"
+  ],
+  "oA88Qj": [
+    "https://yoursite.com"
+  ],
+  "oFjSzI": [
+    "example.com"
+  ],
+  "oQw4Jd": [
+    "SMTP sunucusu"
+  ],
+  "oV8yPh": [
+    [
+      "name"
+    ],
+    " tutuluyor. ",
+    [
+      "total"
+    ],
+    " öğe arasında ",
+    [
+      "position"
+    ],
+    ". sırada"
+  ],
+  "os+5pv": [
+    "Düzenleyicinin kenar çubuğunu sıfırla"
+  ],
+  "ouqXGV": [
+    "Kotlin"
+  ],
+  "oxlXy9": [
+    "Bileşenler yükleniyor…"
+  ],
+  "p6XqKo": [
+    "Bileşen silinemedi"
+  ],
+  "pCFvly": [
+    "Bileşen eklenemedi"
+  ],
+  "pHmaK8": [
+    "EmDash bu içeriğin düzenleme oturumuna henüz katılamadı. Bağlantı birkaç saniyede bir yeniden deneniyor."
+  ],
+  "peMDNA": [
+    "Bloğa git"
+  ],
+  "pvkgOC": [
+    "Sonraki soruna git"
+  ],
+  "pzu7v4": [
+    "Yatay"
+  ],
+  "q5SRBn": [
+    "SMTP ile gönderim"
+  ],
+  "q6tDvP": [
+    [
+      "dayLabel"
+    ],
+    ", ",
+    [
+      "timeLabel"
+    ]
+  ],
+  "qA8Zp+": [
+    "Her zaman gösterilir"
+  ],
+  "qDvaCR": [
+    "SMTP yapılandırması eksik"
+  ],
+  "qFmGVo": [
+    "Seç"
+  ],
+  "qXjC3i": [
+    "Yeniden açmak için yanıtla"
+  ],
+  "qYen5b": [
+    "SMTP parolası veri tabanına kaydedilmeden önce şifrelenir."
+  ],
+  "qauRnR": [
+    "Kopyalanamadı. Metni sayfada seçip kopyalayın."
+  ],
+  "qmVRxm": [
+    "Bileşen eklendi"
+  ],
+  "qvWGzP": [
+    "Tümünü daralt"
+  ],
+  "qvh3Th": [
+    "C"
+  ],
+  "qwcSUy": [
+    "Düz metin girin…"
+  ],
+  "qwypNn": [
+    "Bu blokta gösterilecek içeriği girin."
+  ],
+  "qzsXzo": [
+    "Kaydedilmedi"
+  ],
+  "r8L6Jj": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "“",
+          [
+            "label"
+          ],
+          "” alanında ",
+          "#",
+          " yorum dizisi"
+        ],
+        "other": [
+          "“",
+          [
+            "label"
+          ],
+          "” alanında ",
+          "#",
+          " yorum dizisi"
+        ]
+      }
+    ]
+  ],
+  "rF8SEQ": [
+    "Yorumu düzenle"
+  ],
+  "rdU729": [
+    "Düzen"
+  ],
+  "rkN2Gw": [
+    "Bu adres kısa adını başka bir yazar bilgisi kaydı kullanıyor. Farklı bir kısa ad girin."
+  ],
+  "rnrdEX": [
+    "primary"
+  ],
+  "s6dlur": [
+    "JS"
+  ],
+  "sCTlv5": [
+    "Kaydedilmemiş değişiklikler"
+  ],
+  "sO/y/u": [
+    "E-posta sağlayıcısı"
+  ],
+  "sQia9P": [
+    "Oturum aç"
+  ],
+  "sby+1/": [
+    "Kopyalamak için tıklayın"
+  ],
+  "spkr24": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " menü zaten mevcut olduğu için atlandı"
+        ],
+        "other": [
+          "#",
+          " menü zaten mevcut olduğu için atlandı"
+        ]
+      }
+    ]
+  ],
+  "starter.widget.add": [
+    "Alana ekle"
+  ],
+  "starter.widget.choose": [
+    "Bileşen seçin"
+  ],
+  "starter.widget.type": [
+    "Bileşen türü"
+  ],
+  "sxHW7J": [
+    [
+      "selectedCount",
+      "plural",
+      {
+        "one": [
+          "Ziyaretçiler içeriği yeniden yayımladığınızda görebilir."
+        ],
+        "other": [
+          "Ziyaretçiler içerikleri yeniden yayımladığınızda görebilir."
+        ]
+      }
+    ]
+  ],
+  "t0xvms": [
+    "Bu kaynak yolunu başka bir yönlendirme kullanıyor. Farklı bir yol girin."
+  ],
+  "t1Sw2f": [
+    "Bileşen türleri"
+  ],
+  "t4eJcM": [
+    "<0>",
+    [
+      "people"
+    ],
+    "</0> tarafından düzenlendi"
+  ],
+  "t8Lc2X": [
+    "Oturuma bağlanılıyor…"
+  ],
+  "t8dIOP": [
+    "Spam"
+  ],
+  "tErmBG": [
+    "1 veya daha büyük bir tam sayı girin."
+  ],
+  "tKy02X": [
+    "Buraya dosya yükleyin veya Medya ayrıntıları bölümünden dosyaları buraya taşıyın."
+  ],
+  "tL6W2K": [
+    "Bileşenler"
+  ],
+  "tQcMdF": [
+    "Bu adres kısa adını başka bir alt alan kullanıyor. Farklı bir kısa ad girin."
+  ],
+  "tRILGh": [
+    "Tarih sütununun kaynağı"
+  ],
+  "tVy5Sy": [
+    "WordPress bağlantıyı onaylamadı veya onayın süresi doldu."
+  ],
+  "tX7IU8": [
+    "Alana bir ad verin ve hangi tür verileri kabul edeceğini seçin."
+  ],
+  "tXAHcY": [
+    "Medya kullanımı"
+  ],
+  "tZ5xQy": [
+    "Bir harfle başlayın. Yalnızca küçük harf, rakam ve alt çizgi kullanın."
+  ],
+  "taSY7H": [
+    "Bağlantısı koptu"
+  ],
+  "tfDwj6": [
+    "Yorum dizisi güncellenemedi"
+  ],
+  "tfb1DX": [
+    "Bu tarayıcı düzenleme oturumuna katılamadığı için buradaki değişiklikleriniz kaydedilmeyecek."
+  ],
+  "txKknS": [
+    "Bu içerik çöp kutusuna taşındı veya silindi"
+  ],
+  "u0fx2B": [
+    "Bileşen alanları"
+  ],
+  "u62wQ4": [
+    "Biraz sonra yeniden deneyin."
+  ],
+  "u6Hp4N": [
+    "Markdown"
+  ],
+  "u6Yagz": [
+    "Davet, sihirli bağlantı ve parola kurtarma gibi e-posta özelliklerini kullanmak için yukarıdan SMTP’yi seçin veya bir e-posta sağlayıcısı eklentisi yükleyin."
+  ],
+  "u9zyEx": [
+    [
+      "more",
+      "plural",
+      {
+        "one": [
+          "#",
+          " kişi daha göster"
+        ],
+        "other": [
+          "#",
+          " kişi daha göster"
+        ]
+      }
+    ]
+  ],
+  "uFYAoe": [
+    "Kullanmadığınız sayfaları kapatın. Sayfaları grupları içinde sürükleyerek yeniden sıralayın."
+  ],
+  "uPbhPm": [
+    "“",
+    [
+      "slug"
+    ],
+    "” koleksiyonu bulunamadı"
+  ],
+  "uQdOA0": [
+    "esc"
+  ],
+  "ujQPYb": [
+    "Artık bu içeriği düzenleme yetkiniz yok. Düzenlemeleriniz hâlâ bu sayfada."
+  ],
+  "v8a8o/": [
+    "Başlamak için bir bileşen alanı oluşturun."
+  ],
+  "vEfBJ4": [
+    "En fazla karakter sayısı"
+  ],
+  "vSJd18": [
+    "Video"
+  ],
+  "vcyBmO": [
+    "Dolgulu"
+  ],
+  "vdjzRn": [
+    "Yukarı ok"
+  ],
+  "vfhQv8": [
+    "Eklenti ayrıntıları"
+  ],
+  "vgpfCi": [
+    "Taslağı kaydet"
+  ],
+  "visualEditing.close": [
+    "Kapat"
+  ],
+  "visualEditing.comment": [
+    "Yorum"
+  ],
+  "visualEditing.commentActionFailed": [
+    "Kaydedilemedi. Tekrar deneyin."
+  ],
+  "visualEditing.commentDeleted": [
+    "Yorum silindi"
+  ],
+  "visualEditing.commentOnEntry": [
+    "Bu içerik kaydına yorum yaz"
+  ],
+  "visualEditing.commentOnField": [
+    [
+      "field"
+    ],
+    " alanına yorum ekle"
+  ],
+  "visualEditing.commentOnSelection": [
+    "Seçili bölüme yorum ekle"
+  ],
+  "visualEditing.commentsLoadFailedReload": [
+    "Yorumlar yüklenemedi. Yeniden denemek için sayfayı yenileyin."
+  ],
+  "visualEditing.commentsOnEntry": [
+    "Bu içeriğe ait yorumlar"
+  ],
+  "visualEditing.commentsOnEntryCount": [
+    "Bu içerikte ",
+    [
+      "count"
+    ],
+    " açık yorum var"
+  ],
+  "visualEditing.commentsOnField": [
+    "“",
+    [
+      "field"
+    ],
+    "” alanına ilişkin yorumlar"
+  ],
+  "visualEditing.commentsOnFieldCount": [
+    [
+      "field"
+    ],
+    " alanındaki yorumlar: ",
+    [
+      "count"
+    ],
+    " açık yorum"
+  ],
+  "visualEditing.deletedUser": [
+    "Silinmiş kullanıcı"
+  ],
+  "visualEditing.newComment": [
+    "Yorum yaz"
+  ],
+  "visualEditing.noOpenComments": [
+    "Açık yorum yok"
+  ],
+  "visualEditing.onBlock": [
+    "Blokta"
+  ],
+  "visualEditing.onField": [
+    "“",
+    [
+      "field"
+    ],
+    "” alanında"
+  ],
+  "visualEditing.reply": [
+    "Yanıtla"
+  ],
+  "visualEditing.resolve": [
+    "Çözüldü olarak işaretle"
+  ],
+  "visualEditing.selectionOneParagraph": [
+    "Yorum yazmak için aynı paragraf içinden bir metin seçin"
+  ],
+  "visualEditing.selectionTooLong": [
+    "Seçim, yorum eklemek için çok uzun"
+  ],
+  "visualEditing.selectionUnkeyed": [
+    "Bu bloğa henüz yorum eklenemiyor. İçeriği kaydedip yeniden deneyin."
+  ],
+  "visualEditing.selectionUnsupported": [
+    "Bu metne yorum eklenemiyor. Alanın tamamına yorum yazabilirsiniz."
+  ],
+  "visualEditing.showMoreReplies": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "#",
+          " yanıt daha göster"
+        ],
+        "other": [
+          "#",
+          " yanıt daha göster"
+        ]
+      }
+    ]
+  ],
+  "visualEditing.unknownUser": [
+    "Bilinmeyen kullanıcı"
+  ],
+  "visualEditing.unnamedUser": [
+    "Adsız kullanıcı"
+  ],
+  "visualEditing.writeReply": [
+    "Yanıt yaz"
+  ],
+  "vkzGCv": [
+    [
+      "policyRejected",
+      "plural",
+      {
+        "one": [
+          "Etkilenen içeriği açın, belirtilen sorunu giderin ve yeniden planlayın. Planlama veya yayımlama başarılı olunca bu bildirim kapanır."
+        ],
+        "other": [
+          "Etkilenen içerikleri açın, belirtilen sorunları giderin ve yeniden planlayın. Her bildirim, ilgili içerik başarıyla planlandığında veya yayımlandığında kapanır."
+        ]
+      }
+    ]
+  ],
+  "vl5yC2": [
+    "Parola korumalı içerik kayıtları (",
+    [
+      "0"
+    ],
+    ")"
+  ],
+  "vt/0BC": [
+    "Zig"
+  ],
+  "wQs9XY": [
+    "Bileşen güncellendi"
+  ],
+  "wdpIHN": [
+    "Bir tam sayı girin"
+  ],
+  "wgV7hh": [
+    "“",
+    [
+      "name"
+    ],
+    "” öğesi toplam ",
+    [
+      "total"
+    ],
+    " öğe içinde ",
+    [
+      "position"
+    ],
+    ". sıraya taşındı"
+  ],
+  "ww+nHW": [
+    "4:3"
+  ],
+  "x5yfUx": [
+    "En son düzenlemeleriniz kaydedilemedi"
+  ],
+  "xEGQEX": [
+    "SCSS"
+  ],
+  "xMnzcl": [
+    [
+      "label"
+    ],
+    ", ",
+    [
+      "restored"
+    ]
+  ],
+  "xOviNB": [
+    "Yorum dizisini sil"
+  ],
+  "xeiujy": [
+    "Metin"
+  ],
+  "xrX5Bd": [
+    "robots.txt"
+  ],
+  "xs5QVi": [
+    "En az bir blok türü seçin."
+  ],
+  "xwwlRF": [
+    "Tüm öğeler yeniden varsayılan sırayla gösteriliyor."
+  ],
+  "y05IVV": [
+    "Değişiklikleriniz artık kaydedilmiyor. Devam etmek için düzenleme oturumuna katılın."
+  ],
+  "y6WrfU": [
+    "Son düzenlemeleriniz kaydedilmedi"
+  ],
+  "yVnsoV": [
+    "https://example.com/blog/my-post"
+  ],
+  "yWXI3x": [
+    "Aşağı ok"
+  ],
+  "yeAY64": [
+    "Kısa açıklama"
+  ],
+  "yjeERL": [
+    "düğme"
+  ],
+  "yxF19Y": [
+    [
+      "0",
+      "plural",
+      {
+        "one": [
+          "#",
+          " eklenti"
+        ],
+        "other": [
+          "#",
+          " eklenti"
+        ]
+      }
+    ]
+  ],
+  "yynT8E": [
+    [
+      "label"
+    ],
+    " öğesini göster"
+  ],
+  "zAp9SI": [
+    "Lua"
+  ],
+  "zJVyK8": [
+    "“",
+    [
+      "field"
+    ],
+    "” alanı düzenleniyor"
+  ],
+  "zO1gmR": [
+    "Esc"
+  ],
+  "zQvoOy": [
+    "Bileşen alanı oluştur"
+  ],
+  "zY6PMh": [
+    "Python"
+  ],
+  "zfnQ4v": [
+    "Burada yaptığınız değişiklikler kaydedilmez."
+  ],
+  "zvrb5h": [
+    "Alanın etiketini ve kabul ettiği değerleri değiştirin."
+  ]
+}

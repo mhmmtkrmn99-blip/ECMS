@@ -1,0 +1,188 @@
+{
+  "$schema": "https://emdashcms.com/seed.schema.json",
+  "version": "1",
+  "meta": {
+    "name": "ECMS",
+    "description": "General-purpose starter for a publishing site."
+  },
+  "defaultLocale": "en",
+  "settings": {
+    "title": "ECMS"
+  },
+  "collections": [
+    {
+      "slug": "posts",
+      "label": "Posts",
+      "labelSingular": "Post",
+      "urlPattern": "/posts/{slug}",
+      "supports": [
+        "search",
+        "seo"
+      ],
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "summary",
+          "label": "Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        }
+      ]
+    }
+  ],
+  "taxonomies": [
+    {
+      "name": "category",
+      "label": "Categories",
+      "labelSingular": "Category",
+      "hierarchical": true,
+      "collections": [
+        "posts"
+      ],
+      "terms": [
+        {
+          "slug": "general",
+          "label": "General"
+        }
+      ]
+    },
+    {
+      "name": "tag",
+      "label": "Tags",
+      "labelSingular": "Tag",
+      "hierarchical": false,
+      "collections": [
+        "posts"
+      ]
+    }
+  ],
+  "content": {
+    "posts": [
+      {
+        "id": "hello-world",
+        "slug": "hello-world",
+        "status": "published",
+        "data": {
+          "title": "Hello World",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "welcome",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "hello",
+                  "marks": [],
+                  "text": "This is your first post."
+                }
+              ]
+            }
+          ],
+          "summary": "A sample post for exploring the site."
+        },
+        "taxonomies": {
+          "category": [
+            "general"
+          ]
+        }
+      }
+    ]
+  },
+  "menus": [
+    {
+      "name": "primary",
+      "label": "Main menu",
+      "items": [
+        {
+          "type": "custom",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "type": "custom",
+          "label": "Posts",
+          "url": "/posts/"
+        },
+        {
+          "type": "custom",
+          "label": "Categories",
+          "url": "/#kategoriler"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "label": "Sidebar menu",
+      "items": [
+        {
+          "type": "custom",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "type": "custom",
+          "label": "All posts",
+          "url": "/posts/"
+        }
+      ]
+    },
+    {
+      "name": "footer",
+      "label": "Footer menu",
+      "items": [
+        {
+          "type": "custom",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "type": "custom",
+          "label": "Posts",
+          "url": "/posts/"
+        }
+      ]
+    }
+  ],
+  "widgetAreas": [
+    {
+      "name": "sidebar",
+      "label": "Sidebar",
+      "description": "Shown beside the home page, posts, and archives.",
+      "widgets": [
+        {
+          "type": "menu",
+          "title": "Navigation",
+          "menuName": "sidebar"
+        },
+        {
+          "type": "component",
+          "title": "Categories",
+          "componentId": "core:categories",
+          "props": {
+            "showCount": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "footer",
+      "label": "Footer",
+      "description": "Additional widgets shown below the footer menu.",
+      "widgets": []
+    }
+  ]
+}
