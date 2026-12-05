@@ -1,0 +1,19 @@
+.starter-admin-widgets { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.starter-admin-widget-palette { display: none; }
+.starter-admin-widget-picker { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; margin-block-end: .75rem; }
+.starter-admin-widget-picker > div { display: grid; min-inline-size: 0; flex: 1 1 11rem; gap: .25rem; }
+.starter-admin-widget-picker label { font-weight: 550; font-size: .875rem; }
+.starter-admin-widget-picker select {
+ min-block-size: 2.25rem;
+ inline-size: 100%;
+ border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+ border-radius: .45rem;
+ padding-inline: .5rem;
+ color: inherit;
+ background: Canvas;
+}
+.starter-admin-widget-picker select:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (min-width: 1100px) {
+ .starter-admin-widgets { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.5rem; }
+ .starter-admin-widget-palette { display: block; }
+}
