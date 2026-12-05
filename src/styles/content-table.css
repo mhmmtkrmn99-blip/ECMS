@@ -1,0 +1,38 @@
+.tn-theme .content-table-scroll {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  margin-block: 1.25em;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--tn-edge);
+  border-radius: var(--tn-radius-card);
+}
+
+.tn-theme .content-table-scroll:focus-visible {
+  outline: 2px solid var(--tn-focus);
+  outline-offset: 2px;
+}
+
+.tn-theme .content-table-scroll > table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: calc(var(--tn-reading-size) * .95);
+}
+
+.tn-theme .content-table-scroll > table :is(th, td) {
+  min-inline-size: 7rem;
+  padding: .75rem;
+  border: 1px solid var(--color-border, #ddd);
+  color: var(--tn-ink);
+  text-align: start;
+  vertical-align: top;
+}
+
+.tn-theme .content-table-scroll > table th {
+  background: var(--color-surface, #f5f5f5);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.tn-theme .content-table-scroll > table tbody tr:nth-child(even) { background: var(--color-bg-subtle, #fafafa); }
+.tn-theme .content-table-scroll > table :is(th, td) > p { margin: 0; }

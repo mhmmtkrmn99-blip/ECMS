@@ -1,0 +1,14 @@
+.wrap {
+ box-sizing: border-box;
+ min-inline-size: 0;
+ inline-size: var(--tn-page-inline-size);
+ margin-inline: auto;
+}
+
+.wrap > .tn-breadcrumbs {
+ margin-inline: 0;
+}
+
+.page-share {
+ padding-block: var(--tn-space-3) calc(var(--tn-space-3) + var(--tn-space-1));
+}

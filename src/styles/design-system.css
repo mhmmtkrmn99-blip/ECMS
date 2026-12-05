@@ -1,0 +1,69 @@
+@import './page-layout.css';
+
+@font-face {
+ font-family: Inter;
+ font-style: normal;
+ font-weight: 400 800;
+ font-display: swap;
+ src: url('/fonts/inter-latin-ext.woff2') format('woff2');
+ unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+ font-family: Inter;
+ font-style: normal;
+ font-weight: 400 800;
+ font-display: swap;
+ src: url('/fonts/inter-latin.woff2') format('woff2');
+ unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+.tn-theme, [data-cms-document], .lesson-editor-block {
+ --tn-font: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+ --tn-content-width: 67.5rem;
+ --tn-page-inline-size: min(var(--tn-content-width), calc(100% - 2 * var(--tn-content-gutter)));
+ --tn-reading-inset: clamp(1rem, 3vw, 2.5rem);
+ --tn-reading-border: 1px;
+ --tn-reading-size: clamp(1rem, .95rem + .24vw, 1.08rem);
+ --tn-reading-leading: 1.68;
+ --tn-title-leading: 1.18;
+ --tn-title-tracking: -.035em;
+ --tn-content-gutter: clamp(12px, 3vw, 40px);
+ --tn-title-size: clamp(1.7rem, 1.24rem + 1.2vw, 2.35rem);
+ --tn-reading-title-size: var(--tn-title-size);
+ --tn-heading-font: var(--tn-font);
+ --tn-paper: #f4f7fa;
+ --tn-panel: #fff;
+ --tn-on-action: #fff;
+ --tn-info: var(--tn-action-hover);
+ --tn-success: #276043;
+ --tn-danger: #9c3435;
+ --tn-banner: color-mix(in srgb, var(--tn-action) 36%, var(--tn-heading));
+ --tn-on-banner: #fff;
+ --tn-on-banner-muted: color-mix(in srgb, var(--tn-on-banner) 85%, var(--tn-banner));
+ --tn-banner-soft: color-mix(in srgb, var(--tn-action) 8%, var(--tn-selected));
+ --tn-banner-border: color-mix(in srgb, var(--tn-action) 23%, var(--tn-panel));
+ --tn-surface: #f2f6fa;
+ --tn-selected: #e7eff7;
+ --tn-ink: #243a53;
+ --tn-muted: #4c6076;
+ --tn-edge: #dbe4ef;
+ --tn-edge-strong: #a6bad0;
+ --tn-heading: var(--navy, #142d4d);
+ --tn-action: var(--primary, #506984);
+ --tn-action-hover: color-mix(in srgb, var(--tn-action) 78%, #142946);
+ --tn-rule: var(--accent, #6580a0);
+ --tn-icon: var(--tn-action);
+ --tn-icon-surface: var(--tn-selected);
+ --tn-focus: var(--tn-action);
+ --tn-radius-control: .55rem;
+ --tn-radius-card: .7rem;
+ --tn-radius-feature: .9rem;
+ --tn-shadow: 0 2px 9px #1b3d650c;
+ --tn-space-1: .5rem;
+ --tn-space-2: .75rem;
+ --tn-space-3: 1rem;
+ --tn-control-height: 2.75rem;
+}
+
+@media (max-width: 540px) {
+ .tn-theme { --tn-reading-title-size: clamp(1.44rem, 6.2vw, 1.75rem); }
+}
