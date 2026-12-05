@@ -1,0 +1,178 @@
+---
+import {decodeSlug, getCollectionInfo, getSiteSettings, getTaxonomyTerms, getTerm, resolveEmDashPath, search} from 'emdash';
+import {Image} from 'emdash/ui';
+import CategoryIcon from '../components/CategoryIcon.astro';
+import HomeCategoryCard from '../components/HomeCategoryCard.astro';
+import SearchSubmit from '../components/SearchSubmit.astro';
+import ShareLinks from '../components/ShareLinks.astro';
+import SiteBreadcrumbs from '../components/SiteBreadcrumbs.astro';
+import SiteNotice from '../components/SiteNotice.astro';
+import StarterDocument from '../components/StarterDocument.astro';
+import StarterLayout from '../layouts/StarterLayout.astro';
+import {listPosts, starterContentPath} from '../lib/starter-posts';
+import {starterCategoryLabel, starterLanguage, starterMessages} from '../lib/starter-language';
+import {starterArticle, starterSeo, starterSiteUrl, type StarterEntryData} from '../lib/starter-seo';
+
+const {pathname, searchParams} = Astro.url;
+const language = starterLanguage(Astro.cookies);
+const copy = starterMessages(language);
+Astro.response.headers.set('Vary', 'Cookie');
+const path = pathname.replace(/\/$/, '') || '/';
+const home = path === '/';
+const archive = path === '/posts';
+const searching = path === '/search';
+const matchTerm = /^\/(category|tag)\/([^/]+)$/.exec(path);
+const termSlug = matchTerm && decodeSlug(matchTerm[2]);
+const matchDate = /^\/archives\/(\d{4})(?:\/(0[1-9]|1[0-2]))?$/.exec(path);
+const [site, term, result, categories] = await Promise.all([
+  getSiteSettings(),
+  matchTerm && termSlug ? getTerm(matchTerm[1], termSlug) : null,
+  home || archive || searching || matchTerm || matchDate ? null : resolveEmDashPath<StarterEntryData>(path),
+  home ? getTaxonomyTerms('category', {includeCounts: true}) : [],
+]);
+const content = result?.entry.data;
+const siteTitle = site.title || 'ECMS';
+const preview = searchParams.has('_preview');
+const cursor = searchParams.get('cursor') || undefined;
+const query = (searchParams.get('q') ?? '').trim().slice(0, 120);
+const date = matchDate ? new Date(`${matchDate[1]}-${matchDate[2] || '01'}-01T00:00:00Z`) : null;
+const end = date ? new Date(date) : null;
+if (end && matchDate?.[2]) end.setUTCMonth(end.getUTCMonth() + 1);
+else if (end) end.setUTCFullYear(end.getUTCFullYear() + 1);
+const where = matchTerm && term ? {[matchTerm[1]]: term.slug}
+  : date && end ? {published_at: {gte: date.toISOString(), lt: end.toISOString()}} : undefined;
+const listing = home || archive || Boolean(term || date);
+const posts = listing ? await listPosts({limit: home ? 5 : 12, where, ...(home ? {} : {cursor})}) : null;
+const searchResults = searching && query ? await search(query, {limit: 12, cursor}) : null;
+const nextCursor = posts?.nextCursor ?? searchResults?.nextCursor;
+const nextUrl = nextCursor && !home ? pathname + '?' + new URLSearchParams({...Object.fromEntries(searchParams), cursor: nextCursor}) : null;
+const missing = !listing && !searching && !content;
+if (missing) Astro.response.status = 404;
+const heading = home ? siteTitle : content ? content.title || copy.noTitle
+  : term ? matchTerm?.[1] === 'category' ? starterCategoryLabel(term, language) : term.label
+  : date ? new Intl.DateTimeFormat(language, {year: 'numeric', ...(matchDate?.[2] && {month: 'long'}), timeZone: 'UTC'}).format(date)
+  : archive ? copy.posts : searching ? copy.search : copy.missing;
+const collection = result && !preview ? await getCollectionInfo(result.collection) : null;
+const canonicalPath = result && !preview ? starterContentPath(result.collection, collection?.urlPattern, result.entry)
+  : term && matchTerm ? `/${matchTerm[1]}/${encodeURIComponent(term.slug)}` : path;
+const siteUrl = starterSiteUrl(site, Astro.site, Astro.url);
+const currentUrl = pathname + Astro.url.search;
+const description = content?.summary?.trim() || (home && (site.tagline?.trim() || copy.description)) || term?.description?.trim() || undefined;
+const featured = home ? posts?.items[0] : undefined;
+const remainingPosts = home ? posts?.items.slice(1) : posts?.items;
+const crumbs = [{name: copy.home, url: '/'}, ...(result?.collection === 'posts' || term || date ? [{name: copy.posts, url: '/posts'}] : []),
+  {name: heading || siteTitle, url: canonicalPath}];
+const article = content && starterArticle(content, siteUrl);
+const seo = starterSeo({
+  site, siteUrl, siteTitle, heading, description, language, home, path: canonicalPath, breadcrumbs: crumbs,
+  noindex: Boolean(site.staging || missing || searching || preview || (listing && searchParams.has('cursor'))),
+  collection: result?.collection, entry: result?.entry, article,
+});
+if (seo.noindex) Astro.response.headers.set('X-Robots-Tag', 'noindex');
+if (site.staging) Astro.response.headers.set('Cache-Control', 'private, no-store');
+const shareUrl = seo.canonical?.href ?? new URL(canonicalPath, siteUrl).href;
+const formatDate = new Intl.DateTimeFormat(language, {dateStyle: 'medium', timeZone: 'UTC'});
+---
+<StarterLayout {site} {siteTitle} {seo} reading={Boolean(content)} searchValue={searching ? query : undefined}>
+    <div class:list={['wrap', home ? 'starter-dashboard' : 'starter-inner']}>
+        {!home && !missing && (
+          <SiteBreadcrumbs items={crumbs} currentHref={currentUrl} label={copy.trail} />
+        )}
+
+        {home ? (
+          <section class="starter-hero tn-hero" aria-labelledby="starter-home-title">
+            <div class="starter-hero-copy">
+              <h1 id="starter-home-title">{heading}</h1>
+              {description && <p class="blank-intro">{description}</p>}
+              <div class="starter-hero-actions">
+                <a class="tn-btn tn-btn-primary" href="/posts">{copy.browsePosts} <span aria-hidden="true">↗</span></a>
+                {categories.length > 0 && <a class="tn-btn tn-btn-outline" href="#kategoriler">{copy.browseCategories}</a>}
+              </div>
+            </div>
+            {featured && (
+              <div class="starter-hero-preview tn-card">
+                <p class="starter-feature-label">{copy.featured}</p>
+                <h2>{featured.title || copy.noTitle}</h2>
+                {featured.summary && <p>{featured.summary}</p>}
+                <a href={featured.url}>{copy.read} <span aria-hidden="true">→</span></a>
+              </div>
+            )}
+          </section>
+        ) : missing ? (
+          <section class="starter-heading-panel tn-card" aria-labelledby="missing-title">
+            <h1 id="missing-title">{heading}</h1>
+            <SiteNotice message={copy.missingMessage} action={{href:'/', label:copy.returnHome}} />
+          </section>
+        ) : content ? (
+          <article class="reading-panel tn-card">
+            <header class="reading-heading">
+              {Boolean(content.terms?.category?.length) && (
+                <ul class="starter-entry-terms" aria-label={copy.categories}>
+                  {content.terms?.category?.map((category) => <li><a class="tn-badge" href={`/category/${encodeURIComponent(category.slug)}`}>{starterCategoryLabel(category, language)}</a></li>)}
+                </ul>
+              )}
+              <h1 class="page-title" lang={article?.language}>{heading}</h1>
+              {description && <p class="reading-intro" lang={article?.language}>{description}</p>}
+              {article && Boolean(article.authors.length || article.published) && (
+                <p class="reading-meta">
+                  {article.authors.map(({name, url}, index) => <Fragment>{index > 0 ? ', ' : ''}{url ? <a href={url} rel="author">{name}</a> : name}</Fragment>)}
+                  {article.published && <Fragment>{article.authors.length > 0 ? ' · ' : ''}{copy.published}{' '}
+                    <time datetime={article.published}>{formatDate.format(new Date(article.published))}</time>
+                  </Fragment>}
+                  {article.modified && <Fragment>{' · '}{language === 'tr' ? 'Güncellendi' : 'Updated'}{' '}
+                    <time datetime={article.modified}>{formatDate.format(new Date(article.modified))}</time>
+                  </Fragment>}
+                </p>
+              )}
+            </header>
+            {content.featured_image && <Image image={content.featured_image} />}
+            {content.content && <div lang={article?.language}><StarterDocument value={content.content} contents={copy.contents} table={copy.table} /></div>}
+          </article>
+        ) : (
+          <header class="starter-heading-panel tn-card">
+            <div class="starter-heading-line"><CategoryIcon name={searching ? 'search' : 'book'} size="large" /><h1>{heading}</h1></div>
+            {searching && (
+              <form method="get" action="/search/" role="search" aria-label={copy.siteSearch} class="starter-search">
+                <SearchSubmit id="arama" name="q" value={query} maxlength={120} required aria-label={copy.searchTerm} placeholder={copy.searchPlaceholder} submitLabel={copy.submit} />
+              </form>
+            )}
+          </header>
+        )}
+
+        {home && (
+          <section id="kategoriler" class="starter-section" aria-labelledby="starter-categories-title" tabindex="-1">
+            <h2 id="starter-categories-title">{copy.categories}</h2>
+            {categories.length ? <div class="starter-category-grid">
+              {categories.map((category) => (
+                <HomeCategoryCard href={`/category/${encodeURIComponent(category.slug)}`} icon="folder"
+                  title={starterCategoryLabel(category, language)} description={category.description} count={category.count ?? 0} {copy} />
+              ))}
+            </div> : <SiteNotice message={copy.noCategories} />}
+          </section>
+        )}
+        {remainingPosts && (!home || remainingPosts.length > 0) && (
+          <section class="starter-section" aria-label={home ? copy.recent : copy.postList}>
+            {home && <h2>{copy.recent}</h2>}
+            <div class="starter-list">
+                {remainingPosts.length ? remainingPosts.map((post) => (
+                  <article class="starter-entry tn-card">
+                    {home ? <h3><a href={post.url}>{post.title || copy.noTitle}</a></h3> : (
+                    <h2><a href={post.url}>{post.title || copy.noTitle}</a></h2>
+                    )}
+                    {post.summary && <p>{post.summary}</p>}
+                  </article>
+                )) : <SiteNotice message={copy.noPost} />}
+            </div>
+          </section>
+        )}
+        {searchResults && (
+          <section class="starter-section starter-list" aria-label={copy.results}>
+                {searchResults.items.length ? searchResults.items.map((post) => post.url && (
+                  <article class="starter-entry tn-card"><h2><a href={post.url}>{post.title || copy.noTitle}</a></h2></article>
+                )) : <SiteNotice message={copy.noResults} />}
+          </section>
+        )}
+        {nextUrl && <a class="tn-btn tn-btn-outline starter-next" href={nextUrl}>{copy.next}</a>}
+        {content && !preview && <div class="page-share"><ShareLinks url={shareUrl} {copy} /></div>}
+    </div>
+</StarterLayout>
