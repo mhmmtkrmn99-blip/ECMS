@@ -1,0 +1,37 @@
+---
+import {getMenu, sanitizeHref} from 'emdash';
+import type {MenuItem} from 'emdash';
+import Icon from './Icon.astro';
+import {starterLabel, starterLanguage} from '../lib/starter-language';
+
+interface Props {
+  name?: string;
+  label?: string;
+  items?: MenuItem[];
+  side?: boolean;
+}
+
+const {name, label, items, side} = Astro.props;
+const menu = name ? await getMenu(name) : null;
+const links = items ?? menu?.items ?? [];
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const language = starterLanguage(Astro.cookies);
+---
+{links.length > 0 && (
+  <ul aria-label={starterLabel(label ?? menu?.label, language)}>
+    {links.map((item) => {
+      const href = sanitizeHref(item.url);
+      const active = (href.replace(/\/$/, '') || '/') === current;
+      return (
+        <li>
+          <a href={href} title={item.titleAttr} aria-current={active ? 'page' : undefined}
+            target={item.target} rel={item.target === '_blank' ? 'noopener noreferrer' : undefined}>
+            {side && <Icon name={href === '/' ? 'home' : 'book'} />}
+            <span>{starterLabel(item.label, language)}</span>
+          </a>
+          {item.children.length > 0 && <Astro.self items={item.children} {side} />}
+        </li>
+      );
+    })}
+  </ul>
+)}

@@ -1,0 +1,20 @@
+---
+import type {HTMLAttributes} from 'astro/types';
+import Icon from './Icon.astro';
+
+interface Props extends HTMLAttributes<'div'> {
+ message:string;
+ tone?:'info'|'warning'|'error'|'success';
+ icon?:string;
+ action?:{href:string;label:string};
+}
+const {message,tone='info',icon,action,class:className,...attrs}=Astro.props;
+const label={info:'Bilgi',warning:'Uyarı',error:'Hata',success:'Başarılı'}[tone];
+---
+<div class:list={['tn-alert tn-feedback',{'tn-alert-soft':tone!=='info'},'tn-alert-'+tone,className]} {...attrs}>
+ <div class="tn-feedback-message">
+  <Icon name={icon||'feedback-'+tone}/>
+  <div class="tn-feedback-copy"><p>{tone!=='info'&&<strong>{label} · </strong>}{message}</p></div>
+ </div>
+ {action&&<a class="tn-btn tn-btn-outline" href={action.href}>{action.label}</a>}
+</div>

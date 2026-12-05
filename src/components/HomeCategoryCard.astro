@@ -1,0 +1,37 @@
+---
+import CategoryIcon from './CategoryIcon.astro';
+interface Props {
+ href:string;
+ icon:string;
+ title:string;
+ description?:string;
+ count:number;
+ level?:3|4;
+ layout?:'cards'|'list';
+ copy?:{count:(n:number)=>string; noCount:string; inspect:string};
+}
+const {href,icon,title,description,count,level=3,layout='cards',copy}=Astro.props;
+const Heading=level===3?'h3':'h4';
+---
+<a class="home-category-card tn-card" href={href} data-presentation={layout}>
+ <CategoryIcon name={icon} size="large"/>
+ <div class="category-copy"><Heading>{title}</Heading>{description&&<p>{description}</p>}</div>
+ <span class="category-status">{count>0?(copy?.count(count)??`${count} içerik`):(copy?.noCount??'Henüz içerik yok')}</span>
+ <span class="category-action tn-btn tn-btn-soft tn-action">{copy?.inspect??'İncele'} <span class="category-chevron" aria-hidden="true"></span></span>
+</a>
+<style>
+.home-category-card{display:grid;grid-template-columns:1fr auto;grid-template-areas:"icon status" "copy copy" "action action";align-content:start;align-items:center;gap:16px;min-width:0;width:100%;padding:22px;overflow-wrap:anywhere;transition:border-color .18s,background .18s}
+.home-category-card:is(:hover,:focus-visible){border-color:var(--tn-edge-strong);background:var(--tn-paper)}
+.home-category-card > :global(.category-icon){grid-area:icon}
+.category-copy{grid-area:copy;min-width:0}
+.category-copy :is(h3,h4){margin:0;color:var(--navy);font-size:1.08rem;line-height:1.35}
+.category-copy p{margin:6px 0 0;color:var(--tn-muted);font-size:.92rem;line-height:1.5}
+.category-status{grid-area:status;justify-self:end;color:var(--tn-muted);font-size:.78rem;text-align:end}
+.category-action{grid-area:action;color:var(--tn-action-hover);font-size:.88rem;font-weight:700}
+[data-presentation="list"]{grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"icon copy status action";padding:16px clamp(14px,2.5vw,28px);border:0;border-radius:0}
+[data-presentation="list"] > :global(.category-icon){background:var(--tn-banner-soft)}
+.category-action{justify-self:start;gap:.45rem}
+.category-chevron{display:block;inline-size:.45rem;block-size:.45rem;border-block-start:1.5px solid currentColor;border-inline-end:1.5px solid currentColor;transform:rotate(45deg)}
+@media(max-width:620px){[data-presentation="list"]{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"icon copy" ". status" ". action";gap:6px 14px}.category-status{justify-self:start;text-align:start}}
+@media(max-width:490px){.home-category-card{padding:15px;gap:10px}.home-category-card:not([data-presentation="list"]){grid-template-columns:1fr;grid-template-areas:"icon" "copy" "status" "action"}.home-category-card > :global(.category-icon){width:42px;height:42px}}
+</style>

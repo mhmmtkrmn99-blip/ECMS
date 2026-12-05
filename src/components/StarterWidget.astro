@@ -1,0 +1,94 @@
+---
+import {getTaxonomyTerms, sanitizeHref} from 'emdash';
+import type {TaxonomyTerm, Widget} from 'emdash';
+import {Image, PortableText} from 'emdash/ui';
+import Icon from './Icon.astro';
+import SearchSubmit from './SearchSubmit.astro';
+import StarterMenu from './StarterMenu.astro';
+import {listPosts} from '../lib/starter-posts';
+import {starterCategoryLabel, starterLabel, starterLanguage, starterMessages} from '../lib/starter-language';
+
+interface Props { widget: Widget; side?: boolean; }
+const {widget, side} = Astro.props;
+const options = widget.componentProps ?? {};
+const component = widget.componentId;
+const lang = starterLanguage(Astro.cookies);
+const copy = starterMessages(lang);
+const dateFormat = new Intl.DateTimeFormat(lang, {dateStyle: 'medium', timeZone: 'UTC'});
+const archiveFormat = new Intl.DateTimeFormat(lang, {year: 'numeric', month: 'long', timeZone: 'UTC'});
+const titles: Record<string, string> = {
+  'core:archives': copy.archives, 'core:categories': copy.categories, 'core:recent-posts': copy.recent,
+  'core:search': copy.siteSearch, 'core:tags': copy.tags,
+};
+const title = starterLabel(widget.title, lang) || (component && titles[component]);
+const taxonomy = component === 'core:categories' ? 'category' : component === 'core:tags' ? 'tag' : null;
+const limit = (value: unknown, fallback: number) => typeof value === 'number' && Number.isInteger(value)
+  ? Math.max(1, Math.min(value, 100)) : fallback;
+const count = options.showCount ?? (taxonomy === 'category' ? options.showPostCount ?? true : false);
+const terms = taxonomy ? await getTaxonomyTerms(taxonomy, {includeCounts: count === true}) : [];
+const hierarchical = taxonomy === 'category' && options.hierarchical !== false;
+function flattenTerms(items: TaxonomyTerm[], depth = 0): {term: TaxonomyTerm; depth: number}[] {
+  return items.flatMap((term) => [{term, depth}, ...flattenTerms(term.children, depth + Number(hierarchical))]);
+}
+const allTerms = flattenTerms(terms);
+const termList = taxonomy === 'tag' ? allTerms.slice(0, limit(options.limit, 20)) : allTerms;
+const recent = component === 'core:recent-posts' ? (await listPosts({limit: limit(options.count, 5)})).items : [];
+const archives = new Map<string, {label: string; count: number}>();
+if (component === 'core:archives') {
+  const {items} = await listPosts();
+  for (const {publishedAt} of items) {
+    if (!publishedAt) continue;
+    const date = new Date(publishedAt);
+    const iso = date.toISOString();
+    const yearly = options.type === 'yearly';
+    const key = iso.slice(0, yearly ? 4 : 7).replace('-', '/');
+    const existing = archives.get(key);
+    if (existing) existing.count++;
+    else archives.set(key, {label: yearly ? key : archiveFormat.format(date), count: 1});
+  }
+}
+---
+{(!side || !taxonomy || termList.length > 0) && <section class="starter-widget" data-widget-id={widget.id}>
+  {title && <h2>{title}</h2>}
+  {widget.type === 'content' && widget.content && <PortableText value={widget.content} />}
+  {widget.type === 'menu' && widget.menuName && <nav aria-label={title ?? copy.sideMenu}><StarterMenu name={widget.menuName} {side} /></nav>}
+  {taxonomy && (termList.length ? (
+    <ul>
+      {termList.map(({term, depth}) => (
+        <li style={`--term-depth:${depth}`}>
+          <a href={`/${taxonomy}/${encodeURIComponent(term.slug)}/`} aria-current={Astro.url.pathname.replace(/\/$/, '') === `/${taxonomy}/${encodeURIComponent(term.slug)}` ? 'page' : undefined}>
+            {side && <Icon name={taxonomy === 'category' ? 'folder' : 'book'} />}
+            <span>{taxonomy === 'category' ? starterCategoryLabel(term, lang) : term.label}</span>
+          </a>
+          {count === true && term.count !== undefined && <span class="term-count">{copy.postCount(term.count)}</span>}
+        </li>
+      ))}
+    </ul>
+  ) : <p>{taxonomy === 'category' ? copy.noCategories : copy.noTags}</p>)}
+  {component === 'core:recent-posts' && (recent.length ? (
+    <ul>
+      {recent.map((post) => (
+        <li>
+          {options.showThumbnails && post.featured_image && <Image image={post.featured_image} width={40} height={40} alt="" />}
+          <a href={sanitizeHref(typeof options.urlTemplate === 'string' ? options.urlTemplate
+            .replaceAll(':collection', 'posts').replaceAll(':slug', encodeURIComponent(post.slug))
+            .replaceAll(':id', encodeURIComponent(post.id)).replaceAll(':path', encodeURIComponent(post.slug || post.id)) : post.url)}>{post.title || copy.noTitle}</a>
+          {options.showDate !== false && post.publishedAt && <time datetime={new Date(post.publishedAt).toISOString()}>{dateFormat.format(new Date(post.publishedAt))}</time>}
+        </li>
+      ))}
+    </ul>
+  ) : <p>{copy.noPost}</p>)}
+  {component === 'core:archives' && (archives.size ? (
+    <ul>
+      {[...archives].slice(0, limit(options.limit, 12)).map(([key, archive]) => (
+        <li><a href={`/archives/${key}/`}>{archive.label}</a><span class="term-count">{archive.count}</span></li>
+      ))}
+    </ul>
+  ) : <p>{copy.noArchive}</p>)}
+  {component === 'core:search' && (
+    <form method="get" action="/search/" role="search" aria-label={title}>
+      <SearchSubmit id={`q-${widget.id}`} name="q" aria-label={copy.searchTerm} maxlength={120} required submitLabel={copy.submit}
+        placeholder={typeof options.placeholder === 'string' && options.placeholder !== 'Search...' ? options.placeholder : copy.searchPlaceholder} />
+    </form>
+  )}
+</section>}

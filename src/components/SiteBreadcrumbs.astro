@@ -1,0 +1,18 @@
+---
+interface Props {
+  items: { name: string; url: string }[];
+  currentHref?: string;
+  label?: string;
+  wrapped?: boolean;
+}
+const {items, currentHref, label = 'Breadcrumb', wrapped} = Astro.props;
+---
+<nav class:list={['breadcrumbs', 'tn-breadcrumbs', {wrap: wrapped}]} aria-label={label}>
+  <ol>
+    {items.map(({name,url}, index) => {
+      const current = index === items.length - 1;
+      return <li><a href={current ? currentHref ?? url : url} aria-current={current ? 'page' : undefined}>{name}</a></li>;
+    })}
+  </ol>
+  <slot />
+</nav>

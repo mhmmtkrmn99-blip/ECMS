@@ -1,0 +1,13 @@
+---
+import ReadingDisclosure from './ReadingDisclosure.astro';
+
+const {node} = Astro.props as {node: {question?: string; answer?: string}};
+const question = typeof node.question === 'string' ? node.question.trim() : '';
+const answer = typeof node.answer === 'string' ? node.answer.trim() : '';
+---
+{question && answer && (
+  <ReadingDisclosure class="editor-question">
+    <Fragment slot="label">{question}</Fragment>
+    <p>{answer}</p>
+  </ReadingDisclosure>
+)}

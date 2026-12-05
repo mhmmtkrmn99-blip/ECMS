@@ -1,0 +1,11 @@
+---
+import type {HTMLAttributes} from 'astro/types';
+import Icon from './Icon.astro';
+
+type Props = Omit<HTMLAttributes<'input'>, 'type'> & {id:string; joined?:boolean};
+const {joined, ...attributes}=Astro.props;
+---
+<div class:list={['search-input tn-input', {'tn-join-item':joined}]}>
+ <Icon name="search"/>
+ <input {...attributes} type="search"/>
+</div>

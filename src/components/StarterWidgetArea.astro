@@ -1,0 +1,13 @@
+---
+import {getWidgetArea} from 'emdash';
+import StarterWidget from './StarterWidget.astro';
+
+interface Props { name: string; }
+const {name} = Astro.props;
+const area = await getWidgetArea(name);
+---
+{area?.widgets.length ? (
+  <div class="starter-widgets" data-widget-area={name}>
+    {area.widgets.map((widget) => <StarterWidget widget={widget} side={name === 'sidebar'} />)}
+  </div>
+) : null}

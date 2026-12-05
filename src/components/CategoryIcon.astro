@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {name:string; size?:'large'}
+const {name,size}=Astro.props;
+---
+<span class:list={['category-icon',size]} data-icon={name}><Icon name={name}/></span>
+<style>
+.category-icon {
+ display: inline-grid;
+ place-items: center;
+ flex: none;
+ inline-size: 2.5rem;
+ block-size: 2.5rem;
+ border-radius: var(--tn-radius-control);
+ background: var(--tn-icon-surface);
+ color: var(--tn-icon);
+}
+.large { inline-size: 3.125rem; block-size: 3.125rem; }
+</style>

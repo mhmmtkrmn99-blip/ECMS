@@ -1,0 +1,6 @@
+---
+interface Props {data:object}
+const {data}=Astro.props;
+const json=JSON.stringify(data).replaceAll('<','\\u003c');
+---
+<script type="application/ld+json" set:html={json}/>

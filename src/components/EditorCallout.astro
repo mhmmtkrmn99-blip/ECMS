@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+
+const {node} = Astro.props as {node: {heading?: string; body?: string}};
+const heading = typeof node.heading === 'string' ? node.heading.trim() : '';
+const body = typeof node.body === 'string' ? node.body.trim() : '';
+---
+{body && (
+  <aside class="tn-alert tn-alert-soft tn-alert-info editor-callout">
+    <Icon name="feedback-info" />
+    <div>{heading && <strong>{heading}</strong>}<p>{body}</p></div>
+  </aside>
+)}

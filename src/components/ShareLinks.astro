@@ -1,0 +1,37 @@
+---
+import Icon from './Icon.astro';
+interface Props {url:string; copy?:{shareGroup:string;share:string;copy:string;copied:string;shareError:string};}
+const {url,copy={shareGroup:'Share this page',share:'Share',copy:'Copy link',copied:'Link copied.',shareError:'Could not share. Copy the address from your browser.'}}=Astro.props;
+---
+<div class="share-links" role="group" aria-label={copy.shareGroup} data-copied={copy.copied} data-share-error={copy.shareError}>
+ <button type="button" class="tn-btn tn-btn-soft" data-share-url={url}><Icon name="share"/><span>{copy.share}</span></button>
+ <button type="button" class="tn-btn tn-btn-outline" data-copy-url={url}><Icon name="copy-link"/><span>{copy.copy}</span></button>
+ <span class="share-status" role="status"></span>
+</div>
+<script>
+for (const group of document.querySelectorAll<HTMLElement>('.share-links')) {
+ const status=group.querySelector('.share-status')!;
+ for (const button of group.querySelectorAll<HTMLButtonElement>('button')) {
+  button.addEventListener('click',async()=>{
+   const {shareUrl,copyUrl}=button.dataset;
+   const url=shareUrl||copyUrl!;
+   try {
+    if (shareUrl&&navigator.share) {await navigator.share({title:document.title,url});status.textContent='';}
+    else {await navigator.clipboard.writeText(url);status.textContent=group.dataset.copied??'';}
+   } catch (error) {
+    if (!(error instanceof DOMException&&error.name==='AbortError')) status.textContent=group.dataset.shareError??'';
+   }
+  });
+ }
+}
+</script>
+<style>
+.share-links { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--tn-space-1); }
+.share-links button { gap: .45rem; min-block-size: var(--tn-control-height); min-inline-size: 0; max-inline-size: 100%; block-size: auto; padding: .4rem .7rem; font-size: .8125rem; font-weight: 620; line-height: 1.3; text-align: start; white-space: normal; }
+.share-links button > span { min-inline-size: 0; overflow-wrap: anywhere; }
+.share-links button :global(svg) { width: .85rem; height: .85rem; flex: none; }
+.share-status { color: var(--tn-muted); font-size: .8125rem; }
+.share-status:empty { position: absolute; }
+.share-status:not(:empty) { flex-basis: 100%; }
+@media (max-width: 540px) { .share-links button { flex: 1 1 auto; } }
+</style>

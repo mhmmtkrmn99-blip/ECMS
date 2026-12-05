@@ -1,0 +1,10 @@
+---
+import type {ComponentProps} from 'astro/types';
+import {Block} from 'emdash/ui';
+import {documentHeadingId} from '../lib/document-headings';
+type Props=ComponentProps<typeof Block>;
+const props=Astro.props;
+const node=props.node.style==='h1'?{...props.node,style:'h2'}:props.node;
+const attrs={...props,node,id:documentHeadingId(node)};
+---
+<Block {...attrs}><slot/></Block>

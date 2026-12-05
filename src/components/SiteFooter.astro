@@ -1,0 +1,24 @@
+---
+interface Props {
+  siteName: string;
+  tagline?: string;
+  menuLabel?: string;
+  adminLabel?: string;
+}
+
+const {
+  siteName, tagline, menuLabel = 'Footer menu', adminLabel = 'Admin sign-in',
+} = Astro.props;
+---
+
+<div class="wrap site-footer-content">
+  <div class="site-footer-row tn-footer">
+    <div class="site-footer-brand"><slot name="brand" />{tagline && <p>{tagline}</p>}</div>
+    <div class="site-footer-links">
+      <nav class="site-footer-navigation" aria-label={menuLabel}><slot name="navigation" /></nav>
+      <slot name="links" />
+    </div>
+    <p class="site-footer-copyright">© {new Date().getFullYear()} {siteName} · <a href="/yonetim/">{adminLabel}</a></p>
+  </div>
+  <slot name="widgets" />
+</div>

@@ -1,0 +1,9 @@
+---
+import {starterLanguage, starterMessages} from '../lib/starter-language';
+interface Props { name: string; class?: string; }
+const {name, class: className} = Astro.props;
+const copy = starterMessages(starterLanguage(Astro.cookies));
+---
+<a class:list={['starter-brand', className]} href="/" aria-label={`${name} ${copy.siteHome}`}>
+  <span class="starter-brand-word">{name}</span>
+</a>

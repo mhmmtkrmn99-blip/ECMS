@@ -1,0 +1,10 @@
+---
+import type {ComponentProps} from 'astro/types';
+import SearchInput from './SearchInput.astro';
+type Props=Omit<ComponentProps<typeof SearchInput>,'joined'>&{submitLabel?:string};
+const {submitLabel='Search',...props}=Astro.props;
+---
+<div class="search-join tn-join">
+ <SearchInput {...props} joined/>
+ <button class="tn-btn tn-btn-primary tn-join-item" type="submit">{submitLabel}</button>
+</div>

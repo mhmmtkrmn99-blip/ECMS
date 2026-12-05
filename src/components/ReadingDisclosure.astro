@@ -1,0 +1,14 @@
+---
+interface Props {
+ id?: string;
+ name?: string;
+ open?: boolean;
+ class?: string;
+ bodyClass?: string;
+}
+const {id,name,open,class:className,bodyClass}=Astro.props;
+---
+<details {id} {name} {open} class:list={['reading-disclosure','tn-collapse',className]}>
+ <summary class="tn-collapse-title"><span><slot name="label"/></span></summary>
+ <div class:list={['reading-disclosure-body','tn-collapse-content',bodyClass]}><slot/></div>
+</details>
