@@ -1,0 +1,34 @@
+[data-emdash-editor-actions] {
+  --color-kumo-brand: #315d8f;
+  --color-kumo-brand-hover: #284d78;
+}
+
+[data-emdash-editor-actions] button[data-kumo-component="Button"][style*="var(--color-kumo-brand)"] {
+  background: var(--color-kumo-brand);
+  color: #fff;
+}
+
+[data-emdash-editor-actions] button[data-kumo-component="Button"][style*="var(--color-kumo-brand)"] > .absolute[aria-hidden="true"] {
+  display: none;
+}
+
+[data-emdash-editor-actions] button[data-kumo-component="Button"][style*="var(--color-kumo-brand)"]:enabled:hover {
+  background: var(--color-kumo-brand-hover);
+}
+
+[data-emdash-editor-actions] button[data-ecms-preview] {
+  color: var(--text-color-kumo-default, CanvasText);
+  box-shadow: inset 0 0 0 1px var(--color-kumo-line);
+}
+
+[data-emdash-editor-actions] button:is([data-ecms-preview], [style*="var(--color-kumo-brand)"]):focus-visible {
+  outline: 2px solid var(--color-kumo-focus, currentColor);
+  outline-offset: 2px;
+}
+
+[data-emdash-editor-actions] button:is([data-ecms-preview], [style*="var(--color-kumo-brand)"]):disabled {
+  background: var(--color-kumo-recessed, Canvas);
+  color: var(--text-color-kumo-default, CanvasText);
+  box-shadow: inset 0 0 0 1px var(--color-kumo-line);
+  opacity: 1;
+}

@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {dirname, join} from 'node:path';
 import {adaptStarterWidgets} from './admin-widgets.mjs';
+import {adaptStarterEditor} from './admin-editor.mjs';
 import {adaptStarterSetup} from './admin-setup.mjs';
 
 const require = createRequire(import.meta.url);
@@ -66,7 +67,7 @@ export function starterAdminLocale() {
         }
       }
       if (file.startsWith(adminPath + '/App-') && code.includes('function WidgetAreaPanel(')) {
-        code = localizeEditorBlocks(adaptStarterSetup(code));
+        code = adaptStarterEditor(localizeEditorBlocks(adaptStarterSetup(code)));
         const root = 'function AdminApp(';
         if (!code.includes(root)) throw new Error('EmDash admin root changed.');
         code = code.replace(root, 'if (typeof document !== "undefined") document.addEventListener("ecms:language-change", () => queryClient.invalidateQueries({queryKey:["manifest"]}));\n' + root);
