@@ -4,21 +4,40 @@ interface Props {
   tagline?: string;
   menuLabel?: string;
   adminLabel?: string;
+  creditText: string;
+  showIdentity: boolean;
+  showMenu: boolean;
+  showLanguage: boolean;
+  showCredit: boolean;
+  showAdmin: boolean;
 }
 
 const {
-  siteName, tagline, menuLabel = 'Footer menu', adminLabel = 'Admin sign-in',
+  siteName, tagline, menuLabel = 'Footer menu', adminLabel = 'Admin sign-in', creditText,
+  showIdentity, showMenu, showLanguage, showCredit, showAdmin,
 } = Astro.props;
+const credit = creditText.replace(/\{year\}|\{site\}/g, token =>
+  token === '{year}' ? String(new Date().getFullYear()) : siteName);
 ---
 
 <div class="wrap site-footer-content">
-  <div class="site-footer-row tn-footer">
-    <div class="site-footer-brand"><slot name="brand" />{tagline && <p>{tagline}</p>}</div>
-    <div class="site-footer-links">
-      <nav class="site-footer-navigation" aria-label={menuLabel}><slot name="navigation" /></nav>
-      <slot name="links" />
-    </div>
-    <p class="site-footer-copyright">© {new Date().getFullYear()} {siteName} · <a href="/yonetim/">{adminLabel}</a></p>
+  <div class="site-footer-row tn-footer" class:list={{"has-brand": showIdentity, "has-links": showMenu || showLanguage, "has-credit": showCredit || showAdmin}}>
+    {showIdentity && (
+      <div class="site-footer-brand" data-theme-widget-placement="footerIdentity"><slot name="brand" />{tagline && <p>{tagline}</p>}</div>
+    )}
+    {(showMenu || showLanguage) && (
+      <div class="site-footer-links">
+        {showMenu && <nav class="site-footer-navigation" data-theme-widget-placement="footerMenu" aria-label={menuLabel}><slot name="navigation" /></nav>}
+        {showLanguage && <slot name="links" />}
+      </div>
+    )}
+    {(showCredit || showAdmin) && (
+      <p class="site-footer-copyright">
+        {showCredit && <span data-theme-widget-placement="footerCredit">{credit}</span>}
+        {showCredit && showAdmin && <span aria-hidden="true"> · </span>}
+        {showAdmin && <a data-theme-widget-placement="footerAdmin" href="/yonetim/">{adminLabel}</a>}
+      </p>
+    )}
   </div>
   <slot name="widgets" />
 </div>

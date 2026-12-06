@@ -2,12 +2,14 @@
 import {getWidgetArea} from 'emdash';
 import StarterWidget from './StarterWidget.astro';
 
-interface Props { name: string; }
-const {name} = Astro.props;
-const area = await getWidgetArea(name);
+import type {Widget} from 'emdash';
+
+interface Props { name: string; widgets?: Widget[]; }
+const {name, widgets} = Astro.props;
+const items = widgets ?? (await getWidgetArea(name))?.widgets ?? [];
 ---
-{area?.widgets.length ? (
+{items.length ? (
   <div class="starter-widgets" data-widget-area={name}>
-    {area.widgets.map((widget) => <StarterWidget widget={widget} side={name === 'sidebar'} />)}
+    {items.map((widget) => <StarterWidget widget={widget} side={name === 'sidebar'} />)}
   </div>
 ) : null}

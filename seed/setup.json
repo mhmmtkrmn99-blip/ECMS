@@ -16,6 +16,9 @@
       "labelSingular": "Post",
       "urlPattern": "/posts/{slug}",
       "supports": [
+        "drafts",
+        "revisions",
+        "preview",
         "search",
         "seo"
       ],

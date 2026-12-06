@@ -31,5 +31,6 @@ pnpm-debug.log*
 data/
 backups/
 work/
+.emdash/
 emdash-env.d.ts
 !.env.example

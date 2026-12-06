@@ -29,11 +29,21 @@ Geçiş anahtarını yerelde `http://localhost:4321`, üretimde kalıcı HTTPS a
 | Yazılar, taslaklar ve önizlemeler | Yazılar |
 | Yazı kategorileri | Kategoriler |
 | Üst, sol ve alt menü bağlantıları | Menüler |
-| Sol kenar çubuğu ve altbilgi bileşenleri | Bileşenler |
+| Üstbilgi, kenar çubuğu ve altbilgi bileşenleri | Bileşenler |
+
+**Bileşenler** ekranında tema öğelerini tek tek gösterip gizleyebilir, bağlı menüleri ve site ayarlarını açabilir, arama etiketlerini, telif metnini ve yönetim bağlantısı etiketini değiştirebilirsiniz. Kenar çubuğuna ve altbilgiye yeni bileşenler de ekleyebilirsiniz.
+
+Güncellemeden sonra yazı düzenleyicisinde **Önizleme** düğmesi görünmüyorsa **İçerik Türleri → Yazılar** ekranında **Taslaklar**, **Sürümler** ve **Önizleme** seçeneklerini etkinleştirin. Yeni kurulumlarda bu seçenekler açıktır.
 
 Şablon `primary`, `sidebar` ve `footer` menülerini, `sidebar` ve `footer` bileşen alanlarını kullanır. Görünen adları yönetim panelinden değiştirebilirsiniz. Yeni bir bileşen alanının sitede görünmesi için alanı şablona ekleyin.
 
 Yayın ekibinizin hazırladığı sorular ve yanıtlar için yazı düzenleyicisindeki **Soru ve cevap** bloğunu kullanın. Öne çıkarmak istediğiniz bir not için **Vurgu kutusu** bloğunu ekleyin. Ön yüz, soru ve cevapları sunucuda erişilebilir HTML olarak oluşturur. Okurlar JavaScript kapalıyken de içeriğe erişebilir.
+
+### Okur yorumlarını açma
+
+Yeni kurulumda yorumlar kapalıdır. Site yöneticisi **İçerik Türleri → Yazılar → Yorumlar** bölümünde **Yorumları etkinleştir** anahtarını açıp değişiklikleri kaydedebilir. Yorumların otomatik kapanmaması için süreyi **0** olarak ayarlayın. Bir yazı yeni yorumlara kapandığında daha önce onaylanan yorumlar görünmeye devam eder.
+
+Her yorumu incelemek için **Tüm yorumlar onay gerektirir** seçeneğini seçip **Oturum açmış kullanıcıları otomatik onayla** seçeneğini kapatın. Gönderileri **Yorumlar** ekranından onaylayın ve sonucu ziyaretçi olarak yazı sayfasında kontrol edin. Form, sitenin kendi `/_emdash/api/comments/` uç noktasına gönderim yapar. Barındırma aracınızda bu yolu erişilebilir tutun ve sayfanın özel, depolanmayan önbellek başlıklarını koruyun. [EmDash koleksiyon ayarları](https://docs.emdashcms.com/concepts/collections/#collection-behavior)
 
 ## Yayına hazırlık
 

@@ -2819,5 +2819,113 @@
   ],
   "zvrb5h": [
     "Alanın etiketini ve kabul ettiği değerleri değiştirin."
+  ],
+  "ecms.preview.allow": [
+    "Tarayıcıda açılır pencerelere izin verip tekrar deneyin."
+  ],
+  "ecms.preview.blocked": [
+    "Önizleme sekmesi açılamadı"
+  ],
+  "ecms.preview.retry": [
+    "Biraz sonra tekrar deneyin."
+  ],
+  "ecms.preview.unavailable": [
+    "Önizleme bağlantısı alınamadı"
+  ],
+  "starter.widget.area.footer": [
+    "Altbilgi"
+  ],
+  "starter.widget.area.sidebar": [
+    "Kenar çubuğu"
+  ],
+  "starter.widget.defaults": [
+    "Tema öğeleri"
+  ],
+  "starter.widget.extra": [
+    "Ek bileşenler"
+  ],
+  "starter.widget.footerCredit": [
+    "Telif metni"
+  ],
+  "starter.widget.footerMenu": [
+    "Alt menü"
+  ],
+  "starter.widget.mobileMenu": [
+    "Üst menü (mobil)"
+  ],
+  "starter.widget.noExtra": [
+    "Henüz ek bileşen yok."
+  ],
+  "starter.widget.sideMenu": [
+    "Kenar çubuğu menüsü"
+  ],
+  "starter.widget.area.header": [
+    "Üstbilgi"
+  ],
+  "starter.widget.cancel": [
+    "Vazgeç"
+  ],
+  "starter.widget.edit": [
+    "Düzenle"
+  ],
+  "starter.widget.footerAdmin": [
+    "Yönetim girişi"
+  ],
+  "starter.widget.footerAdmin.field.label": [
+    "Yönetim bağlantısı etiketi"
+  ],
+  "starter.widget.footerCredit.field.text": [
+    "Telif metni"
+  ],
+  "starter.widget.footerCredit.field.text.help": [
+    "Geçerli yıl için {year}, site adı için {site} kullanabilirsiniz."
+  ],
+  "starter.widget.footerIdentity": [
+    "Site kimliği"
+  ],
+  "starter.widget.footerLanguage": [
+    "Dil bağlantıları"
+  ],
+  "starter.widget.headerIdentity": [
+    "Mobil site kimliği"
+  ],
+  "starter.widget.headerMenu": [
+    "Masaüstü üst menüsü"
+  ],
+  "starter.widget.headerSearch": [
+    "Üstbilgi araması"
+  ],
+  "starter.widget.headerSearch.field.label": [
+    "Erişilebilir arama etiketi"
+  ],
+  "starter.widget.headerSearch.field.placeholder": [
+    "Arama alanı yer tutucusu"
+  ],
+  "starter.widget.hidden": [
+    "Gizli"
+  ],
+  "starter.widget.hide": [
+    "Gizle"
+  ],
+  "starter.widget.loading": [
+    "Bileşen ayarları yükleniyor…"
+  ],
+  "starter.widget.loadError": [
+    "Bileşen ayarları yüklenemedi."
+  ],
+  "starter.widget.retry": [
+    "Yeniden dene"
+  ],
+  "starter.widget.save": [
+    "Kaydet"
+  ],
+  "starter.widget.saveError": [
+    "Değişiklikler kaydedilemedi. Yeniden deneyin."
+  ],
+  "starter.widget.show": [
+    "Göster"
+  ],
+  "starter.widget.sidebarIdentity": [
+    "Site kimliği"
   ]
 }

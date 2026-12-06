@@ -33,11 +33,21 @@ Use `http://localhost:4321` for local passkey registration and your final HTTPS 
 | Posts, drafts and previews | Posts |
 | Post categories | Categories |
 | Main, sidebar and footer links | Menus |
-| Sidebar and footer widgets | Widgets |
+| Header, sidebar and footer widgets | Widgets |
+
+Use **Widgets** to show or hide individual theme items, edit their menus or site settings, and change the search labels, copyright text and admin link label. Sidebar and footer also support additional widgets.
+
+If Posts has no **Preview** button after an upgrade, enable **Drafts**, **Revisions** and **Preview** in **Content Types → Posts**. New installs enable these options during setup.
 
 The template uses the menu identifiers `primary`, `sidebar` and `footer`, and the widget area identifiers `sidebar` and `footer`. You can edit the display names in the admin. A new widget area needs to be added to the template before it appears on the site.
 
 Use **Question and answer** in the post editor for questions and answers written by your editorial team. Use **Callout** to highlight a note. The public site renders the questions and answers as accessible HTML on the server so readers can access them with JavaScript disabled.
+
+### Enable reader comments
+
+Comments are off on a fresh install. A site administrator can enable them under **Content Types → Posts → Comments**. Turn on **Enable comments**, set a closing period if needed, and save. Set the period to **0** to keep published posts open to new comments indefinitely. Once a post closes, previously approved comments stay visible.
+
+To review every submission, select **All comments require approval** and turn off **Auto-approve authenticated users**. Approve submissions on the **Comments** screen, then check the published post as a visitor. The comment form submits to the site's own `/_emdash/api/comments/` endpoint. Allow that path through your hosting proxy and honor the page's private/no-store cache headers. [EmDash collection settings](https://docs.emdashcms.com/concepts/collections/#collection-behavior)
 
 ## Deploy and prepare for launch
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.3
+
+- Add opt-in reader comments to published posts and explain moderation in both setup guides.
+
+- Open signed draft previews from the editor and calendar. Report blocked tabs and unavailable links inside the admin.
+- Improve preview and publish button contrast and announce whether editor settings are expanded.
+- Show or hide individual header, sidebar and footer theme items, edit their text, and access the menus and settings they use.
+
 ## 0.1.2
 
 - The mobile navigation announces itself as a modal while open and restores the menu-button focus when closed.

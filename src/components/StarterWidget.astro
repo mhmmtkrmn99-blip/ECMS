@@ -48,7 +48,8 @@ if (component === 'core:archives') {
   }
 }
 ---
-{(!side || !taxonomy || termList.length > 0) && <section class="starter-widget" data-widget-id={widget.id}>
+{(!side || !taxonomy || termList.length > 0) && <section class="starter-widget" data-widget-id={widget.id}
+  data-theme-widget-placement={side && widget.type === 'menu' && widget.menuName === 'sidebar' ? 'sideMenu' : undefined}>
   {title && <h2>{title}</h2>}
   {widget.type === 'content' && widget.content && <PortableText value={widget.content} />}
   {widget.type === 'menu' && widget.menuName && <nav aria-label={title ?? copy.sideMenu}><StarterMenu name={widget.menuName} {side} /></nav>}

@@ -7,6 +7,7 @@ import SearchSubmit from '../components/SearchSubmit.astro';
 import ShareLinks from '../components/ShareLinks.astro';
 import SiteBreadcrumbs from '../components/SiteBreadcrumbs.astro';
 import SiteNotice from '../components/SiteNotice.astro';
+import StarterComments from '../components/StarterComments.astro';
 import StarterDocument from '../components/StarterDocument.astro';
 import StarterLayout from '../layouts/StarterLayout.astro';
 import {listPosts, starterContentPath} from '../lib/starter-posts';
@@ -53,6 +54,10 @@ const heading = home ? siteTitle : content ? content.title || copy.noTitle
   : date ? new Intl.DateTimeFormat(language, {year: 'numeric', ...(matchDate?.[2] && {month: 'long'}), timeZone: 'UTC'}).format(date)
   : archive ? copy.posts : searching ? copy.search : copy.missing;
 const collection = result && !preview ? await getCollectionInfo(result.collection) : null;
+const showComments = Boolean(result?.collection === 'posts' && content?.id && collection?.commentsEnabled);
+const closingDays = collection?.commentsClosedAfterDays ?? 0;
+const commentDeadline = showComments && closingDays > 0 && content?.publishedAt ? new Date(content.publishedAt) : null;
+if (commentDeadline) commentDeadline.setDate(commentDeadline.getDate() + closingDays);
 const canonicalPath = result && !preview ? starterContentPath(result.collection, collection?.urlPattern, result.entry)
   : term && matchTerm ? `/${matchTerm[1]}/${encodeURIComponent(term.slug)}` : path;
 const siteUrl = starterSiteUrl(site, Astro.site, Astro.url);
@@ -69,7 +74,8 @@ const seo = starterSeo({
   collection: result?.collection, entry: result?.entry, article,
 });
 if (seo.noindex) Astro.response.headers.set('X-Robots-Tag', 'noindex');
-if (site.staging) Astro.response.headers.set('Cache-Control', 'private, no-store');
+if (site.staging || showComments) Astro.response.headers.set('Cache-Control', 'private, no-store');
+if (showComments) Astro.response.headers.set('X-LiteSpeed-Cache-Control', 'no-store');
 const shareUrl = seo.canonical?.href ?? new URL(canonicalPath, siteUrl).href;
 const formatDate = new Intl.DateTimeFormat(language, {dateStyle: 'medium', timeZone: 'UTC'});
 ---
@@ -174,5 +180,9 @@ const formatDate = new Intl.DateTimeFormat(language, {dateStyle: 'medium', timeZ
         )}
         {nextUrl && <a class="tn-btn tn-btn-outline starter-next" href={nextUrl}>{copy.next}</a>}
         {content && !preview && <div class="page-share"><ShareLinks url={shareUrl} {copy} /></div>}
+        {showComments && content?.id && (
+          <StarterComments collection="posts" contentId={content.id} {language}
+            open={!commentDeadline || !(Date.now() > commentDeadline.getTime())} />
+        )}
     </div>
 </StarterLayout>
