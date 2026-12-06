@@ -11,6 +11,8 @@ const destinations = {
   posts: `${admin}/content/posts`,
   menus: `${admin}/menus`,
   widgets: `${admin}/widgets`,
+  postType: `${admin}/content-types/posts`,
+  comments: `${admin}/comments`,
   settings: `${admin}/settings`,
 };
 
@@ -84,9 +86,19 @@ const tr = {
       title: 'Menüleri ve bileşenleri yönetin',
       items: [
         ['Menüler', 'Üst menü, sol menü ve altbilgi bağlantılarını düzenleyin. Varsa kategori veya yayımlanmış yazılara bağlantı ekleyin.'],
-        ['Bileşenler', 'Sol kenar çubuğu veya altbilgi alanını seçip bir bileşen ekleyin. Sonucu görmek için ziyaretçi sayfasını yenileyin.'],
+        ['Bileşenler', 'Üstbilgi, kenar çubuğu veya altbilgi bölümünü açın. Tema öğelerini tek tek gösterip gizleyebilir, bağlı menüleri veya ayarları açabilir ve metinleri düzenleyebilirsiniz. Kenar çubuğu ve altbilgide Ek bileşenler bölümünden yeni bileşen ekleyebilirsiniz.'],
       ],
       links: [['Menüleri aç', destinations.menus], ['Bileşenleri aç', destinations.widgets]],
+    },
+    {
+      title: 'Okur yorumlarını açın',
+      lead: 'Yorumlar varsayılan olarak kapalıdır. Site yöneticisi dilerse tüm yayımlanmış yazılarda açabilir.',
+      items: [
+        ['Yorumları etkinleştir', 'İçerik Türleri → Yazılar → Yorumlar bölümünde Yorumları etkinleştir anahtarını açıp değişiklikleri kaydedin.'],
+        ['Onay ve süre', 'Her yorumu incelemek için Tüm yorumlar onay gerektirir seçeneğini seçip Oturum açmış kullanıcıları otomatik onayla seçeneğini kapatın. Kapatma süresine 0 yazarsanız yorumlar otomatik kapanmaz.'],
+        ['Yorumları yönet', 'Yönetim panelindeki Yorumlar ekranından bekleyen yorumları inceleyip onaylayın. Ardından yazıyı ziyaretçi olarak açıp yorumun göründüğünü kontrol edin.'],
+      ],
+      links: [['Yazı ayarlarını aç', destinations.postType], ['Yorumları yönet', destinations.comments]],
     },
     {
       title: 'Arama görünürlüğünü yönetin',
@@ -160,9 +172,19 @@ const en: typeof tr = {
       title: 'Manage menus and widgets',
       items: [
         ['Menus', 'Edit links in the main menu, sidebar and footer. If you have categories or published posts, you can link to them here.'],
-        ['Widgets', 'Choose a sidebar or footer area and add a widget. Refresh the public page to see your change.'],
+        ['Widgets', 'Open the header, sidebar or footer. Show or hide individual theme items, open their menus or settings, and edit their text. To add a sidebar or footer item, use Additional widgets.'],
       ],
       links: [['Open menus', destinations.menus], ['Open widgets', destinations.widgets]],
+    },
+    {
+      title: 'Enable reader comments',
+      lead: 'Comments are off by default. A site administrator can enable them on published posts.',
+      items: [
+        ['Enable comments', 'Open Content Types → Posts → Comments, switch on Enable comments, and save your changes.'],
+        ['Moderation and closing', 'To review every comment, select All comments require approval and turn off Auto-approve authenticated users. Set the closing period to 0 to keep comments open indefinitely.'],
+        ['Manage comments', 'Review and approve pending comments in the admin Comments screen. Open the post as a visitor to check that the approved comment appears.'],
+      ],
+      links: [['Open post settings', destinations.postType], ['Manage comments', destinations.comments]],
     },
     {
       title: 'Manage search visibility',
