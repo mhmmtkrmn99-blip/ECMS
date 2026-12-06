@@ -1,5 +1,6 @@
 ---
 import {getMenu, getSiteSettings, getWidgetArea} from 'emdash';
+import {getDb} from 'emdash/runtime';
 import SiteChrome from '../components/SiteChrome.astro';
 import JsonLd from '../components/JsonLd.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -30,7 +31,7 @@ for (const key of ['q', 'cursor']) {
 }
 const languageTarget = Astro.url.pathname + (languageParams.size ? '?' + languageParams : '');
 const [primaryMenu, sidebarMenu, sidebarWidgets, widgets] = await Promise.all([
-  getMenu('primary'), getMenu('sidebar'), getWidgetArea('sidebar'), getThemeWidgetSettings(Astro.locals.emdash?.db),
+  getMenu('primary'), getMenu('sidebar'), getWidgetArea('sidebar'), getDb().then(getThemeWidgetSettings),
 ]);
 const sideItems = (sidebarWidgets?.widgets ?? []).filter(item =>
   widgets.sideMenu.visible || item.type !== 'menu' || item.menuName !== 'sidebar');
