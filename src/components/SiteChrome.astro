@@ -10,6 +10,8 @@ interface Props {
   closeLabel?: string;
   reading?: boolean;
   navigationLabel?: string;
+  showNavigation?: boolean;
+  showSearch?: boolean;
   search?: {
     action?: string;
     label?: string;
@@ -22,7 +24,7 @@ interface Props {
 }
 const {
   skipLabel = 'Skip to content', sidebarLabel = 'Navigation menu', openLabel = 'Open navigation menu', closeLabel = 'Close navigation menu',
-  reading, navigationLabel = 'Main menu', search,
+  reading, navigationLabel = 'Main menu', showNavigation = true, showSearch = true, search,
 } = Astro.props;
 const {
   action = '/search/', label = 'Search the site', placeholder = 'Search the site…', formLabel, submitLabel, value, required,
@@ -43,10 +45,12 @@ const {
     <header class="topbar tn-navbar">
       <button class="menu-toggle tn-btn tn-btn-outline" type="button" aria-expanded="false" aria-controls="site-menu" aria-label={openLabel} data-open-label={openLabel} data-close-label={closeLabel}><Icon name="menu" /></button>
       <slot name="mobileBrand" />
-      <nav aria-label={navigationLabel}><slot name="topNavigation" /></nav>
-      <form class="top-search" action={action} method="get" role="search" aria-label={formLabel}>
-        <SearchSubmit id="site-search" name="q" aria-label={label} {placeholder} {value} {submitLabel} {required} maxlength={120} />
-      </form>
+      {showNavigation && <nav data-theme-widget-placement="headerMenu" aria-label={navigationLabel}><slot name="topNavigation" /></nav>}
+      {showSearch && (
+        <form class="top-search" data-theme-widget-placement="headerSearch" action={action} method="get" role="search" aria-label={formLabel}>
+          <SearchSubmit id="site-search" name="q" aria-label={label} {placeholder} {value} {submitLabel} {required} maxlength={120} />
+        </form>
+      )}
     </header>
     <main id="icerik" tabindex="-1" class:list={{'reading-page': reading}}>
       <slot />
@@ -79,7 +83,8 @@ function setMenu(requested: boolean) {
 }
 toggle.addEventListener('click', () => {
   setMenu(true);
-  sidebar.querySelector<HTMLAnchorElement>('a')?.focus({preventScroll:true});
+  const firstLink = sidebar.querySelector<HTMLAnchorElement>('a');
+  (firstLink ?? sidebar.querySelector<HTMLButtonElement>('.drawer-close'))?.focus({preventScroll:true});
 });
 function dismissMenu() { setMenu(false); toggle.focus(); }
 shade.addEventListener('click', dismissMenu);

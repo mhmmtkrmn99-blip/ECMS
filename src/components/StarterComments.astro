@@ -1,0 +1,44 @@
+---
+import {CommentForm, Comments} from 'emdash/ui/comments';
+import type {StarterLanguage} from '../lib/starter-language';
+
+interface Props {
+  collection: string;
+  contentId: string;
+  language: StarterLanguage;
+  open: boolean;
+}
+
+const {collection, contentId, language, open} = Astro.props;
+const turkish = language === 'tr';
+const listLabels = turkish ? {
+  heading: (count: number) => count === 0 ? 'Henüz yorum yok' : `${count} yorum`,
+  member: 'Site üyesi',
+  like: 'Beğen',
+} : undefined;
+const formLabels = turkish ? {
+  name: 'Adınız',
+  email: 'E-posta',
+  comment: 'Yorum',
+  submit: 'Yorumu gönder',
+  submitting: 'Gönderiliyor…',
+  published: 'Yorumunuz yayımlandı.',
+  pending: 'Yorumunuz incelenmek üzere gönderildi.',
+  error: 'Yorum gönderilemedi. Lütfen daha sonra yeniden deneyin.',
+  networkError: 'Bağlantı hatası. Lütfen tekrar deneyin.',
+} : undefined;
+---
+
+<section class="reading-panel starter-comments tn-card" aria-labelledby="reader-comments">
+  <h2 id="reader-comments">{turkish ? 'Okur yorumları' : 'Reader comments'}</h2>
+  <Comments {collection} {contentId} locale={language} threaded labels={listLabels} />
+  {open ? (
+    <CommentForm {collection} {contentId} labels={formLabels} />
+  ) : (
+    <p>{turkish ? 'Bu yazı yeni yorumlara kapalı.' : 'This post is closed to new comments.'}</p>
+  )}
+</section>
+
+<style>
+.starter-comments { display: grid; gap: 1rem; margin-block-start: var(--tn-space-3, 1rem); }
+</style>
