@@ -1,5 +1,5 @@
 ---
-import {getMenu, getSiteSettings} from 'emdash';
+import {getMenu, getSiteSettings, getWidgetArea} from 'emdash';
 import SiteChrome from '../components/SiteChrome.astro';
 import JsonLd from '../components/JsonLd.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -8,6 +8,7 @@ import StarterMenu from '../components/StarterMenu.astro';
 import StarterWidgetArea from '../components/StarterWidgetArea.astro';
 import {starterLanguage, starterLanguageLink, starterMessages} from '../lib/starter-language';
 import type {starterSeo} from '../lib/starter-seo';
+import {getThemeWidgetSettings} from '../lib/theme-widget-settings';
 import daisyStyle from '../styles/daisy.css?url';
 import '../styles/blank-reading.css';
 import '../styles/reading.css';
@@ -28,8 +29,14 @@ for (const key of ['q', 'cursor']) {
   if (value !== null) languageParams.set(key, value);
 }
 const languageTarget = Astro.url.pathname + (languageParams.size ? '?' + languageParams : '');
-const [primaryMenu, sidebarMenu] = await Promise.all([getMenu('primary'), getMenu('sidebar')]);
-const sidebarLinks = new Set(sidebarMenu?.items.map((item) => item.url));
+const [primaryMenu, sidebarMenu, sidebarWidgets, widgets] = await Promise.all([
+  getMenu('primary'), getMenu('sidebar'), getWidgetArea('sidebar'), getThemeWidgetSettings(Astro.locals.emdash?.db),
+]);
+const sideItems = (sidebarWidgets?.widgets ?? []).filter(item =>
+  widgets.sideMenu.visible || item.type !== 'menu' || item.menuName !== 'sidebar');
+const sidebarLinks = new Set(sideItems.some(item => item.type === 'menu' && item.menuName === 'sidebar')
+  ? sidebarMenu?.items.map(item => item.url) : []);
+const searchLabel = widgets.headerSearch.fields.label || copy.searchLabel;
 const mobileLinks = primaryMenu?.items.filter((item) => item.children.length > 0 || !sidebarLinks.has(item.url)) ?? [];
 ---
 <!doctype html>
@@ -57,19 +64,30 @@ const mobileLinks = primaryMenu?.items.filter((item) => item.children.length > 0
   </head>
   <body>
     <SiteChrome {reading} skipLabel={copy.skip} sidebarLabel={copy.sidebar} openLabel={copy.openMenu} closeLabel={copy.closeMenu}
-      navigationLabel={copy.upperMenu} search={{action: '/search/', label: copy.searchLabel, placeholder: copy.searchLabel + '…', formLabel: copy.headerSearch, submitLabel: copy.submit, value: searchValue, required: true}}>
-  <StarterBrand slot="sidebarBrand" name={siteTitle} />
-  <Fragment slot="navigation">
-    <StarterWidgetArea name="sidebar" />
-    {mobileLinks.length > 0 && <nav class="starter-widget starter-mobile-links" aria-label={copy.upperMenu}><StarterMenu items={mobileLinks} side /></nav>}
+      navigationLabel={copy.upperMenu} showNavigation={widgets.headerMenu.visible && Boolean(primaryMenu?.items.length)} showSearch={widgets.headerSearch.visible}
+      search={{action: '/search/', label: searchLabel, placeholder: widgets.headerSearch.fields.placeholder || copy.searchLabel + '…',
+        formLabel: widgets.headerSearch.fields.label || copy.headerSearch, submitLabel: copy.submit, value: searchValue, required: true}}>
+  <Fragment slot="sidebarBrand">
+    {widgets.sidebarIdentity.visible && <StarterBrand name={siteTitle} placement="sidebarIdentity" />}
   </Fragment>
-  <StarterBrand slot="mobileBrand" name={siteTitle} class="mobile-brand" />
+  <Fragment slot="navigation">
+    <StarterWidgetArea name="sidebar" widgets={sideItems} />
+    {widgets.mobileMenu.visible && mobileLinks.length > 0 && (
+      <nav class="starter-widget starter-mobile-links" aria-label={copy.upperMenu} data-theme-widget-placement="mobileMenu"><StarterMenu items={mobileLinks} side /></nav>
+    )}
+  </Fragment>
+  <Fragment slot="mobileBrand">
+    {widgets.headerIdentity.visible && <StarterBrand name={siteTitle} class="mobile-brand" placement="headerIdentity" />}
+  </Fragment>
   <StarterMenu slot="topNavigation" items={primaryMenu?.items ?? []} />
   <slot />
-  <SiteFooter slot="footer" siteName={siteTitle} tagline={site.tagline} menuLabel={copy.footerMenu} adminLabel={copy.admin}>
+  <SiteFooter slot="footer" siteName={siteTitle} tagline={site.tagline} menuLabel={copy.footerMenu}
+    adminLabel={widgets.footerAdmin.fields.label || copy.admin} creditText={widgets.footerCredit.fields.text}
+    showIdentity={widgets.footerIdentity.visible} showMenu={widgets.footerMenu.visible}
+    showLanguage={widgets.footerLanguage.visible} showCredit={widgets.footerCredit.visible} showAdmin={widgets.footerAdmin.visible}>
     <StarterBrand slot="brand" name={siteTitle} />
     <StarterMenu slot="navigation" name="footer" />
-    <nav slot="links" class="starter-languages" aria-label={copy.language}>
+    <nav slot="links" class="starter-languages" aria-label={copy.language} data-theme-widget-placement="footerLanguage">
       <a href={starterLanguageLink('tr', languageTarget)} lang="tr" aria-current={language === 'tr' ? 'true' : undefined}>Türkçe</a>
       <a href={starterLanguageLink('en', languageTarget)} lang="en" aria-current={language === 'en' ? 'true' : undefined}>English</a>
     </nav>
